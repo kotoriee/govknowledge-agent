@@ -1,0 +1,30 @@
+{"question": "社保缴纳的比例是多少？", "expected_doc_ids": ["社保缴纳指南"], "expected_answer_keywords": ["16%", "8%"], "type": "single_doc"}
+{"question": "社保卡丢失后如何补办？", "expected_doc_ids": ["社保卡办理"], "expected_answer_keywords": ["挂失", "12333", "补卡"], "type": "single_doc"}
+{"question": "医保报销的比例是多少？", "expected_doc_ids": ["医保报销流程"], "expected_answer_keywords": ["85%", "90%", "95%"], "type": "single_doc"}
+{"question": "公积金在哪些情况下可以提取？", "expected_doc_ids": ["公积金提取条件"], "expected_answer_keywords": ["购房", "租房", "退休"], "type": "single_doc"}
+{"question": "公积金最高贷款额度是多少？", "expected_doc_ids": ["公积金贷款指南"], "expected_answer_keywords": ["60", "120"], "type": "single_doc"}
+{"question": "公积金账户如何查询？", "expected_doc_ids": ["公积金账户查询"], "expected_answer_keywords": ["12329", "APP", "微信公众号"], "type": "single_doc"}
+{"question": "迁户口需要哪些材料？", "expected_doc_ids": ["户口迁移办理"], "expected_answer_keywords": ["户口簿", "身份证", "准予迁入证明"], "type": "single_doc"}
+{"question": "身份证丢失了怎么办？", "expected_doc_ids": ["身份证补办流程"], "expected_answer_keywords": ["补办", "40元", "临时身份证"], "type": "single_doc"}
+{"question": "居住证如何办理？", "expected_doc_ids": ["居住证办理指南"], "expected_answer_keywords": ["居住半年", "身份证", "15个工作日"], "type": "single_doc"}
+{"question": "办理营业执照需要哪些材料？", "expected_doc_ids": ["营业执照办理"], "expected_answer_keywords": ["登记申请书", "章程", "股东身份证明"], "type": "single_doc"}
+{"question": "企业变更登记需要什么材料？", "expected_doc_ids": ["企业变更登记"], "expected_answer_keywords": ["股东会决议", "章程", "营业执照"], "type": "single_doc"}
+{"question": "政务服务如何评价？", "expected_doc_ids": ["政务服务评价说明"], "expected_answer_keywords": ["非常满意", "非常不满意", "绩效考核"], "type": "single_doc"}
+{"question": "社保缴费基数如何确定？", "expected_doc_ids": ["社保缴纳指南"], "expected_answer_keywords": ["上一年度", "月平均工资", "300%", "60%"], "type": "single_doc"}
+{"question": "医保哪些情况不报销？", "expected_doc_ids": ["医保报销流程"], "expected_answer_keywords": ["工伤", "第三方", "境外", "美容"], "type": "single_doc"}
+{"question": "公积金贷款需要什么条件？", "expected_doc_ids": ["公积金贷款指南"], "expected_answer_keywords": ["连续足额缴存", "6个月", "信用良好"], "type": "single_doc"}
+{"question": "社保卡有哪些功能？", "expected_doc_ids": ["社保卡办理"], "expected_answer_keywords": ["身份凭证", "就医结算", "金融支付"], "type": "single_doc"}
+{"question": "企业变更需要在多长时间内申请？", "expected_doc_ids": ["企业变更登记"], "expected_answer_keywords": ["30日"], "type": "single_doc"}
+{"question": "居住证每年需要签注吗？", "expected_doc_ids": ["居住证办理指南"], "expected_answer_keywords": ["每年", "签注", "一个月"], "type": "single_doc"}
+{"question": "营业执照办理需要多少钱？", "expected_doc_ids": ["营业执照办理"], "expected_answer_keywords": ["不收取工本费"], "type": "single_doc"}
+{"question": "政务服务差评如何处理的？", "expected_doc_ids": ["政务服务评价说明"], "expected_answer_keywords": ["限期整改", "回访", "约谈"], "type": "single_doc"}
+{"question": "社保和公积金有什么区别？", "expected_doc_ids": ["社保缴纳指南", "公积金提取条件"], "expected_answer_keywords": ["社保", "公积金", "不同"], "type": "multi_turn"}
+{"question": "我在外地丢了身份证，可以在异地补办吗？", "expected_doc_ids": ["身份证补办流程"], "expected_answer_keywords": ["异地办理", "居住证"], "type": "single_doc"}
+{"question": "公积金租房提取能提多少？", "expected_doc_ids": ["公积金提取条件"], "expected_answer_keywords": ["1500", "3000"], "type": "single_doc"}
+{"question": "办理社保卡需要多久？", "expected_doc_ids": ["社保卡办理"], "expected_answer_keywords": ["15个工作日"], "type": "single_doc"}
+{"question": "异地就医怎么报销？", "expected_doc_ids": ["医保报销流程"], "expected_answer_keywords": ["异地就医备案", "直接结算", "手工报销"], "type": "single_doc"}
+{"question": "今天天气怎么样？", "expected_doc_ids": [], "expected_answer_keywords": [], "type": "out_of_domain"}
+{"question": "美国总统是谁？", "expected_doc_ids": [], "expected_answer_keywords": [], "type": "out_of_domain"}
+{"question": "如何做红烧肉？", "expected_doc_ids": [], "expected_answer_keywords": [], "type": "out_of_domain"}
+{"question": "Python的装饰器是什么？", "expected_doc_ids": [], "expected_answer_keywords": [], "type": "out_of_domain"}
+{"question": "明天股市会涨吗？", "expected_doc_ids": [], "expected_answer_keywords": [], "type": "out_of_domain"}

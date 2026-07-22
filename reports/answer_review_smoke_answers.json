@@ -1,0 +1,42 @@
+[
+  {
+    "id": "0013dac3c691ab11",
+    "question": "山东省如何体现“加快新型城镇化进程”？",
+    "reference_answer": "山东省有加快新型城镇化进程的措施，包括积极构筑城镇体系、做大做强城市、完善基础设施等。",
+    "expected_doc_id": "modelscope-0013dac3c691ab11",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，山东省通过积极构筑城镇体系、做大做强城市、完善基础设施等措施来体现“加快新型城镇化进程”。[来源：山东省如何体现“加快新型城镇化进程”？#modelscope-0013dac3c691ab11-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0013dac3c691ab11"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0013dac3c691ab11",
+      "modelscope-074545073f58229d",
+      "modelscope-0f496fb87484b610",
+      "modelscope-0305f4f2f6cec4b5"
+    ],
+    "latency_ms": 21913
+  },
+  {
+    "id": "0031b4be5fbf3ccd",
+    "question": "申请研制新兽药使用一类病原微生物审批中的一.类病原微生物是指哪些病原微生物?",
+    "reference_answer": "研制新兽药使用一类病原微生物审批中的一类病原微生物是指《动物病原微生物分类名录》规定的第一类动物病 原微生物。",
+    "expected_doc_id": "modelscope-0031b4be5fbf3ccd",
+    "trust_tier": "official_unverified",
+    "answer": "申请研制新兽药使用一类病原微生物审批中的一类病原微生物是指《动物病原微生物分类名录》规定的第一类动物病原微生物。[来源：申请研制新兽药使用一类病原微生物审批中的一.类病原微生物是指哪些病原微生物?#modelscope-0031b4be5fbf3ccd-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0031b4be5fbf3ccd"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0031b4be5fbf3ccd",
+      "modelscope-09a51614f86d216d",
+      "modelscope-07c39556ac61d3c8",
+      "modelscope-0e38a494b1aca1ce"
+    ],
+    "latency_ms": 20811
+  }
+]

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GovKnowledge Agent</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#1f2937;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}.container{max-width:880px;margin:auto;padding:24px}.header{text-align:center;margin-bottom:18px}.header h1{margin:0;font-size:24px}.header p{margin:6px 0;color:#64748b;font-size:13px}.config{display:grid;grid-template-columns:2fr 1.2fr 1fr auto;gap:8px;margin-bottom:12px}.config input,.composer input{min-width:0;padding:10px 12px;border:1px solid #cbd5e1;border-radius:8px;background:#fff}.config button,.composer button{border:0;border-radius:8px;padding:10px 16px;cursor:pointer}.config button{border:1px solid #2563eb;background:#fff;color:#2563eb}.panel{overflow:hidden;border-radius:12px;background:#fff;box-shadow:0 4px 18px #0f172a12}.messages{min-height:360px;max-height:560px;overflow:auto;padding:18px}.empty{text-align:center;color:#94a3b8;padding:120px 16px}.msg{display:flex;flex-direction:column;margin:0 0 16px}.msg.user{align-items:flex-end}.label{margin-bottom:4px;color:#94a3b8;font-size:11px}.bubble{max-width:86%;padding:11px 14px;border-radius:12px;background:#f1f5f9;white-space:pre-wrap;line-height:1.6}.user .bubble{background:#dbeafe;color:#1d4ed8}.meta{max-width:86%;margin-top:6px;color:#64748b;font-size:11px}.composer{display:flex;gap:8px;padding:14px;border-top:1px solid #e2e8f0}.composer input{flex:1}.composer button{background:#2563eb;color:#fff}.composer button:disabled{background:#93c5fd}@media(max-width:760px){.config{grid-template-columns:1fr}.container{padding:12px}}
+</style>
+</head>
+<body>
+<main class="container">
+  <header class="header">
+    <h1>GovKnowledge Agent</h1>
+    <p>政务知识库问答 · 已启用用户权限与会话隔离</p>
+  </header>
+  <section class="config" aria-label="连接配置">
+    <input id="apiToken" type="password" autocomplete="off" placeholder="Bearer Token（不持久化）">
+    <input id="threadId" readonly placeholder="会话 ID 由服务端生成">
+    <input id="category" placeholder="知识分类（可选）">
+    <button type="button" onclick="newConversation()">新会话</button>
+  </section>
+  <section class="panel">
+    <div class="messages" id="messages"><div class="empty">输入问题开始咨询</div></div>
+    <div class="composer">
+      <input id="questionInput" maxlength="4000" placeholder="请输入问题" onkeydown="if(event.key==='Enter')send()">
+      <button id="sendBtn" type="button" onclick="send()">发送</button>
+    </div>
+  </section>
+</main>
+<script>
+function addMessage(role,text,meta=''){
+  const box=document.getElementById('messages');
+  const empty=box.querySelector('.empty');if(empty)empty.remove();
+  const item=document.createElement('div');item.className='msg '+role;
+  const label=document.createElement('div');label.className='label';label.textContent=role==='user'?'你':'助手';
+  const bubble=document.createElement('div');bubble.className='bubble';bubble.textContent=text;
+  item.append(label,bubble);
+  if(meta){const detail=document.createElement('div');detail.className='meta';detail.textContent=meta;item.appendChild(detail)}
+  box.appendChild(item);box.scrollTop=box.scrollHeight;
+}
+function newConversation(){
+  document.getElementById('threadId').value='';
+  document.getElementById('messages').innerHTML='<div class="empty">输入问题开始新会话</div>';
+}
+async function send(){
+  const input=document.getElementById('questionInput');
+  const question=input.value.trim();
+  const token=document.getElementById('apiToken').value.trim();
+  if(!question)return;
+  if(!token){alert('请先输入 Bearer Token');return}
+  const threadId=document.getElementById('threadId').value.trim();
+  const category=document.getElementById('category').value.trim();
+  const body={question};if(threadId)body.thread_id=threadId;if(category)body.category=category;
+  const button=document.getElementById('sendBtn');button.disabled=true;
+  addMessage('user',question);input.value='';
+  try{
+    const response=await fetch('/api/v1/chat',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Authorization':'Bearer '+token},
+      body:JSON.stringify(body)
+    });
+    const data=await response.json();
+    if(!response.ok){addMessage('assistant',data.detail||'请求失败','HTTP '+response.status);return}
+    document.getElementById('threadId').value=data.thread_id;
+    const sources=(data.citations||[]).map(c=>'['+c.chunk_id+'] '+c.title).join('\n');
+    const trace=data.trace||{};
+    const meta=[data.status,'检索 '+(trace.retrieved_count||0)+' 条','耗时 '+(trace.latency_ms||0)+' ms'].join(' · ');
+    addMessage('assistant',data.answer+(sources?'\n\n来源：\n'+sources:''),meta);
+  }catch(_error){addMessage('assistant','网络错误，请稍后重试')}
+  finally{button.disabled=false}
+}
+</script>
+</body>
+</html>

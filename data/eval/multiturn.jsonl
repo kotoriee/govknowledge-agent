@@ -1,0 +1,10 @@
+{"question":"办理营业执照需要满足什么条件？","expected_doc_ids":["营业执照办理"],"expected_answer_keywords":[],"type":"context_seed","session_id":"biz-license","turn":1}
+{"question":"那需要哪些材料？","expected_doc_ids":["营业执照办理"],"expected_answer_keywords":["登记申请书","章程"],"type":"multi_turn","session_id":"biz-license","turn":2}
+{"question":"申请公积金贷款需要什么条件？","expected_doc_ids":["公积金贷款指南"],"expected_answer_keywords":[],"type":"context_seed","session_id":"housing-loan","turn":1}
+{"question":"那最高能贷多少？","expected_doc_ids":["公积金贷款指南"],"expected_answer_keywords":["60","120"],"type":"multi_turn","session_id":"housing-loan","turn":2}
+{"question":"居住证怎么办理？","expected_doc_ids":["居住证办理指南"],"expected_answer_keywords":[],"type":"context_seed","session_id":"residence-permit","turn":1}
+{"question":"那多久能办好？","expected_doc_ids":["居住证办理指南"],"expected_answer_keywords":["15个工作日"],"type":"multi_turn","session_id":"residence-permit","turn":2}
+{"question":"社保卡有哪些功能？","expected_doc_ids":["社保卡办理"],"expected_answer_keywords":[],"type":"context_seed","session_id":"social-card","turn":1}
+{"question":"那丢了怎么办？","expected_doc_ids":["社保卡办理"],"expected_answer_keywords":["挂失","补卡"],"type":"multi_turn","session_id":"social-card","turn":2}
+{"question":"身份证丢失后怎么办？","expected_doc_ids":["身份证补办流程"],"expected_answer_keywords":[],"type":"context_seed","session_id":"id-card","turn":1}
+{"question":"那可以异地办理吗？","expected_doc_ids":["身份证补办流程"],"expected_answer_keywords":["异地办理"],"type":"multi_turn","session_id":"id-card","turn":2}

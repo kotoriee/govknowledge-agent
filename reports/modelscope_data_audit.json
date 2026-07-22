@@ -1,0 +1,17 @@
+{
+  "total": 7376,
+  "selected": 150,
+  "trust_tiers": {
+    "reference_only": 4346,
+    "official_unverified": 3030
+  },
+  "flags": {
+    "contains_url": 256,
+    "contains_phone": 1168,
+    "time_sensitive": 2503,
+    "short_answer": 227,
+    "short_question": 15,
+    "question_answer_mismatch": 1
+  },
+  "manual_source_verification_required": true
+}

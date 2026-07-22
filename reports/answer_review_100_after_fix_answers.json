@@ -1,0 +1,2006 @@
+[
+  {
+    "id": "0013dac3c691ab11",
+    "question": "山东省如何体现“加快新型城镇化进程”？",
+    "reference_answer": "山东省有加快新型城镇化进程的措施，包括积极构筑城镇体系、做大做强城市、完善基础设施等。",
+    "expected_doc_id": "modelscope-0013dac3c691ab11",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，山东省在“加快新型城镇化进程”方面的体现包括：积极构筑城镇体系、做大做强城市、完善基础设施等措施。[来源：山东省如何体现“加快新型城镇化进程”？#modelscope-0013dac3c691ab11-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0013dac3c691ab11"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0013dac3c691ab11",
+      "modelscope-074545073f58229d",
+      "modelscope-0f496fb87484b610",
+      "modelscope-0305f4f2f6cec4b5"
+    ],
+    "latency_ms": 12414
+  },
+  {
+    "id": "0031b4be5fbf3ccd",
+    "question": "申请研制新兽药使用一类病原微生物审批中的一.类病原微生物是指哪些病原微生物?",
+    "reference_answer": "研制新兽药使用一类病原微生物审批中的一类病原微生物是指《动物病原微生物分类名录》规定的第一类动物病 原微生物。",
+    "expected_doc_id": "modelscope-0031b4be5fbf3ccd",
+    "trust_tier": "official_unverified",
+    "answer": "申请研制新兽药使用一类病原微生物审批中的一类病原微生物是指《动物病原微生物分类名录》规定的第一类动物病原微生物。[来源：申请研制新兽药使用一类病原微生物审批中的一.类病原微生物是指哪些病原微生物?#modelscope-0031b4be5fbf3ccd-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0031b4be5fbf3ccd"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0031b4be5fbf3ccd",
+      "modelscope-07c39556ac61d3c8",
+      "modelscope-09a51614f86d216d",
+      "modelscope-0e38a494b1aca1ce"
+    ],
+    "latency_ms": 12245
+  },
+  {
+    "id": "00672318bc4488c0",
+    "question": "天津市政府“三个转变”具体是指哪些方面？",
+    "reference_answer": "三个转变”具体是指：第一，转变政府职能，提高政府为经济社会发展服务、为人民服务的能力和水平；第二，转变政府管理方式，规范政府行为，加强政府监管；第三，转变政府服务方式，加强公共服务建设，提高公共服务水平。",
+    "expected_doc_id": "modelscope-00672318bc4488c0",
+    "trust_tier": "official_unverified",
+    "answer": "天津市政府“三个转变”具体是指：\n- 第一，转变政府职能，提高政府为经济社会发展服务、为人民服务的能力和水平；\n- 第二，转变政府管理方式，规范政府行为，加强政府监管；\n- 第三，转变政府服务方式，加强公共服务建设，提高公共服务水平。[来源：天津市政府“三个转变”具体是指哪些方面？#modelscope-00672318bc4488c0-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-00672318bc4488c0"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-00672318bc4488c0",
+      "modelscope-0695bd8565fee8dd",
+      "modelscope-0a83d42e28988b66",
+      "modelscope-02b3f5aea8fb6699"
+    ],
+    "latency_ms": 12229
+  },
+  {
+    "id": "006c564e71d96005",
+    "question": "哪些情况下，申请续展登记需要进行复核检测？",
+    "reference_answer": "1. 根据相关法律法规、技术规范，需要对产品质量安全检测项目进行调整的； 2. 产品检测方法发生改变的； 3. 监督抽查中有不合格记录的。",
+    "expected_doc_id": "modelscope-006c564e71d96005",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，申请续展登记需要进行复核检测的情况包括：\n\n1. 根据相关法律法规、技术规范，需要对产品质量安全检测项目进行调整的；\n2. 产品检测方法发生改变的；\n3. 监督抽查中有不合格记录的。\n\n[来源：哪些情况下，申请续展登记需要进行复核检测？#modelscope-006c564e71d96005-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-006c564e71d96005"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-006c564e71d96005",
+      "modelscope-057dc158a4eb03c7",
+      "modelscope-0440cba15e5364a3",
+      "modelscope-07e1d40ec1f0ef9b"
+    ],
+    "latency_ms": 11806
+  },
+  {
+    "id": "008b99a2e41452ff",
+    "question": "农业转基因生物的安全控制措施包括哪些方面？",
+    "reference_answer": "主要包括：①采取必要的安全控制措施确保进口的农业转基因生物是我国已批准的转化体。②详细描述从产地国到中国境内所有环节（包括装卸、分销、加工、运输、存储、标识等）对农业转基因生物所采取的安全控制措施，明确采取安全控制措施的责任主体。",
+    "expected_doc_id": "modelscope-008b99a2e41452ff",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，农业转基因生物的安全控制措施主要包括以下两个方面：\n\n1. 采取必要的安全控制措施，确保进口的农业转基因生物是我国已批准的转化体。[来源：农业转基因生物的安全控制措施包括哪些方面？#modelscope-008b99a2e41452ff-0000]\n\n2. 详细描述从产地国到中国境内所有环节（包括装卸、分销、加工、运输、存储、标识等）对农业转基因生物所采取的安全控制措施，并明确采取这些安全控制措施的责任主体。[来源：农业转基因生物的安全控制措施包括哪些方面？#modelscope-008b99a2e41452ff-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-008b99a2e41452ff"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-008b99a2e41452ff",
+      "modelscope-06ac0c5dd29ba69f",
+      "modelscope-0a41f1121248fe05",
+      "modelscope-062d4281f437c78b"
+    ],
+    "latency_ms": 9526
+  },
+  {
+    "id": "00bdf553cd019123",
+    "question": "国产药品再注册审批中《药品生产许可证》没有相应品种的生产范围能否办理药品再注册？",
+    "reference_answer": "不能办理再注册。需在《药品生产许可证》上增加相应范围后再提出申请。",
+    "expected_doc_id": "modelscope-00bdf553cd019123",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，不能办理再注册。需在《药品生产许可证》上增加相应范围后再提出申请。[来源：国产药品再注册审批中《药品生产许可证》没有相应品种的生产范围能否办理药品再注册？#modelscope-00bdf553cd019123-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-00bdf553cd019123"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-00bdf553cd019123",
+      "modelscope-0e38a494b1aca1ce",
+      "modelscope-0a8bca9690f9b4c7",
+      "modelscope-09a51614f86d216d"
+    ],
+    "latency_ms": 8115
+  },
+  {
+    "id": "00cbb2d656f91834",
+    "question": "关于发往四川使用的台湾地区公证书查询，核验对公证书有什么要求？",
+    "reference_answer": "当事人如对公证书正本有任何添加或涂改，不予核验。",
+    "expected_doc_id": "modelscope-00cbb2d656f91834",
+    "trust_tier": "official_unverified",
+    "answer": "关于发往四川使用的台湾地区公证书查询，核验要求为：当事人如对公证书正本有任何添加或涂改，不予核验。[来源：关于发往四川使用的台湾地区公证书查询，核验对公证书有什么要求？#modelscope-00cbb2d656f91834-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-00cbb2d656f91834"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-00cbb2d656f91834",
+      "modelscope-0aafd32232f264bc",
+      "modelscope-0e04a8e341263588",
+      "modelscope-041ae8e5b9cedac8"
+    ],
+    "latency_ms": 7541
+  },
+  {
+    "id": "00d4449287f80295",
+    "question": "上海市政府将如何加强公共卫生和体育事业建设？",
+    "reference_answer": "上海市政府将坚持预防为主的方针，切实加大对公共卫生的财政投入和政策支持，全面实施“公共卫生三年行动计划”和“健康城市三年行动计划”，建成上海市公共卫生中心；加快公共卫生医疗救治机构建设，完成市、区（县）疾病预防控制中心和卫生监督所的建设，增强突发公共卫生事件应急处理能力，不断提高疾病预防水平。大力推进乡镇卫生院建设，建立和完善新型农村合作医疗制度，提高农民医疗保障水平。引导和支持广大市民广泛参与各种健康促进活动，提倡科学健康文明的生活方式。建成上海国际赛车场，办好一级方程式世界锦标赛中国站比赛，有重点地加快竞技体育发展，办好全国大学生运动会，加快百个社区公共运动场等社区健身设施建设，推动全民健身活动的深入开展。",
+    "expected_doc_id": "modelscope-00d4449287f80295",
+    "trust_tier": "official_unverified",
+    "answer": "上海市政府将坚持预防为主的方针，切实加大对公共卫生的财政投入和政策支持，全面实施“公共卫生三年行动计划”和“健康城市三年行动计划”，建成上海市公共卫生中心；加快公共卫生医疗救治机构建设，完成市、区（县）疾病预防控制中心和卫生监督所的建设，增强突发公共卫生事件应急处理能力，不断提高疾病预防水平。[来源：上海市政府将如何加强公共卫生和体育事业建设？#modelscope-00d4449287f80295-0000]同时，大力推进乡镇卫生院建设，建立和完善新型农村合作医疗制度，提高农民医疗保障水平，引导和支持广大市民广泛参与各种健康促进活动，提倡科学健康文明的生活方式。[来源：上海市政府将如何加强公共卫生和体育事业建设？#modelscope-00d4449287f80295-0000]在体育事业方面，建成上海国际赛车场，办好一级方程式世界锦标赛中国站比赛，有重点地加快竞技体育发展，办好全国大学生运动会，加快百个社区公共运动场等社区健身设施建设，推动全民健身活动的深入开展。[来源：上海市政府将如何加强公共卫生和体育事业建设？#modelscope-00d4449287f80295-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-00d4449287f80295"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-00d4449287f80295",
+      "modelscope-0e24ea02fc1614b1",
+      "modelscope-078da7a9670da0dd",
+      "modelscope-0c007a34f07bf767"
+    ],
+    "latency_ms": 10595
+  },
+  {
+    "id": "00ecbd2d8b5cd8e3",
+    "question": "海南在经济社会发展中取得了哪些成绩？",
+    "reference_answer": "海南在经济社会发展中取得了的成绩包括：地区生产总值增长7—7.5%，地方一般公共预算收入增长8%，固定资产投资、社会消费品零售总额均增长10%，货物、服务进出口总额均增长20%，外商直接投资翻一番，城镇和农村常住居民人均可支配收入分别增长8.2%和8.5%，居民消费价格涨幅控制在3.5%左右，城镇新增就业9万人以上，城镇调查失业率控制在5.5%以内，研究与试验发展经费占地区生产总值比重达0.54%，常住人口城镇化率提高到60%。",
+    "expected_doc_id": "modelscope-00ecbd2d8b5cd8e3",
+    "trust_tier": "official_unverified",
+    "answer": "海南在经济社会发展中取得的成绩包括：地区生产总值增长7—7.5%，地方一般公共预算收入增长8%，固定资产投资、社会消费品零售总额均增长10%，货物、服务进出口总额均增长20%，外商直接投资翻一番，城镇和农村常住居民人均可支配收入分别增长8.2%和8.5%，居民消费价格涨幅控制在3.5%左右，城镇新增就业9万人以上，城镇调查失业率控制在5.5%以内，研究与试验发展经费占地区生产总值比重达0.54%，常住人口城镇化率提高到60%。[来源：海南在经济社会发展中取得了哪些成绩？#modelscope-00ecbd2d8b5cd8e3-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-00ecbd2d8b5cd8e3"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-00ecbd2d8b5cd8e3",
+      "modelscope-07bfc7e17f16164a",
+      "modelscope-0693ce490a636e0d",
+      "modelscope-0f496fb87484b610"
+    ],
+    "latency_ms": 8233
+  },
+  {
+    "id": "00fc8fe986d178f8",
+    "question": "棉花进口关税配额分配数量被告知后，去哪里申领“农产品进口关税配额证”？",
+    "reference_answer": "在受理该企业申请的委托机构申领“农产品进口关税配额证”。",
+    "expected_doc_id": "modelscope-00fc8fe986d178f8",
+    "trust_tier": "official_unverified",
+    "answer": "在受理该企业申请的委托机构申领“农产品进口关税配额证”。[来源：棉花进口关税配额分配数量被告知后，去哪里申领“农产品进口关税配额证”？#modelscope-00fc8fe986d178f8-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-00fc8fe986d178f8"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-00fc8fe986d178f8",
+      "modelscope-03d311fed66d6447",
+      "modelscope-07ff5d557c3cb232",
+      "modelscope-020531f409ee8565"
+    ],
+    "latency_ms": 7474
+  },
+  {
+    "id": "0134ac71363b5826",
+    "question": "未向社保机构申请就医治疗而发生医疗费用的如何办？",
+    "reference_answer": "属于非初次治疗用人单位没有向社保机构申请就医的发生医疗费用的，须由工伤职工写情况说明，用人单位填报《工伤人员继续治疗申请表》向社保机构补就医申请，同意后方可申报工伤医疗费用，原则上非特殊情况社保机构不同意其就医申请，所发生的费用由责任人承担。",
+    "expected_doc_id": "modelscope-0134ac71363b5826",
+    "trust_tier": "official_unverified",
+    "answer": "对于未向社保机构申请就医治疗而发生的医疗费用，处理方式如下：\n\n- 如果是**非初次治疗**，且用人单位没有向社保机构申请就医，需要由工伤职工写情况说明，用人单位填报《工伤人员继续治疗申请表》，向社保机构补办就医申请。经社保机构同意后，方可申报工伤医疗费用。原则上，非特殊情况社保机构不会同意该就医申请，因此所发生的费用由责任人承担。[来源：未向社保机构申请就医治疗而发生医疗费用的如何办？#modelscope-0134ac71363b5826-0000]\n\n请注意：以上回答仅针对工伤医疗费用情形，其他情况（如生育保险等）需另行参考相关规定。",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0134ac71363b5826"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0134ac71363b5826",
+      "modelscope-06aad3dfca8d2c1b",
+      "modelscope-05d0b866b14bace6",
+      "modelscope-0acd9eea020ae39d"
+    ],
+    "latency_ms": 9374
+  },
+  {
+    "id": "015125c1919be6d9",
+    "question": "关于建筑工程初级专业技术职称申报（认定类），你好，我是“建筑工程”专业毕业，可以参加职称认定吗？",
+    "reference_answer": "您好！该专业符合此次申报要求。认定的专业需要与所学专业一致（仅限省住房城乡建设厅直属事业单位）",
+    "expected_doc_id": "modelscope-015125c1919be6d9",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，您“建筑工程”专业毕业是可以参加职称认定的，认定的专业需要与所学专业一致，但该认定仅限省住房城乡建设厅直属事业单位。[来源：关于建筑工程初级专业技术职称申报（认定类），你好，我是“建筑工程”专业毕业，可以参加职称认定吗？#modelscope-015125c1919be6d9-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-015125c1919be6d9"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-015125c1919be6d9",
+      "modelscope-057dc158a4eb03c7",
+      "modelscope-035a0daec2348471",
+      "modelscope-086cf7bc31092e44"
+    ],
+    "latency_ms": 7349
+  },
+  {
+    "id": "01da51863bb3d983",
+    "question": "陕西省在扩大开放方面采取了哪些措施？",
+    "reference_answer": "陕西省在扩大开放方面，持续推动改革开放向纵深发展，落实高水平贸易和投资自由化便利化政策，优化开放领域、开放层次、开放结构，加快打造国际一流营商环境。",
+    "expected_doc_id": "modelscope-01da51863bb3d983",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，陕西省在扩大开放方面采取了以下措施：持续推动改革开放向纵深发展，落实高水平贸易和投资自由化便利化政策，优化开放领域、开放层次、开放结构，加快打造国际一流营商环境。[来源：陕西省在扩大开放方面采取了哪些措施？#modelscope-01da51863bb3d983-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-01da51863bb3d983"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-01da51863bb3d983",
+      "modelscope-07f0edfc4a98b7f2",
+      "modelscope-0dfa7653c563f394",
+      "modelscope-06ac0c5dd29ba69f"
+    ],
+    "latency_ms": 7921
+  },
+  {
+    "id": "01e52b1cf5b53b84",
+    "question": "浙江如何推进生态文明建设？",
+    "reference_answer": "要加强生态环境保护，推进绿色发展，加强环境基础设施建设，提高生态环境保护水平，要加强生态环境保护，推进绿色发展，加强环境基础设施建设，提高生态环境保护水平，要加强生态环境保护，推进绿色发展，加强环境基础设施建设，提高生态环境保护水平，要加强生态环境保护，推进绿色发展，加强环境基础设施建设，提高生态环境保护水平，要加强生态环境保护，推进绿色发展，加强环境基础设施建设，提高生态环境保护水平。",
+    "expected_doc_id": "modelscope-01e52b1cf5b53b84",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，浙江省推进生态文明建设的措施包括：加强生态环境保护，推进绿色发展，加强环境基础设施建设，提高生态环境保护水平。[来源：浙江如何推进生态文明建设？#modelscope-01e52b1cf5b53b84-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-01e52b1cf5b53b84"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-01e52b1cf5b53b84",
+      "modelscope-07d7323b00c75233",
+      "modelscope-0ae6e0f5c377755c",
+      "modelscope-06d95695a3d11564"
+    ],
+    "latency_ms": 7876
+  },
+  {
+    "id": "01f1ac4626ebf279",
+    "question": "公费师范生跨省任教后，由谁负责管理？",
+    "reference_answer": "根据《教育部办公厅关于免费师范毕业生就业相关政策的通知》（教师厅【2011】1号）精神，免费师范毕业生跨省任教后，由接收地省级教育行政部门负责其履约管理。",
+    "expected_doc_id": "modelscope-01f1ac4626ebf279",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，公费师范生跨省任教后，由接收地省级教育行政部门负责其履约管理。[来源：公费师范生跨省任教后，由谁负责管理？#modelscope-01f1ac4626ebf279-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-01f1ac4626ebf279"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-01f1ac4626ebf279",
+      "modelscope-0b0e9905d5b62ea0",
+      "modelscope-09ffdf6f828cff9a",
+      "modelscope-02b3f5aea8fb6699"
+    ],
+    "latency_ms": 6990
+  },
+  {
+    "id": "01fc01ab7f3dbdb1",
+    "question": "股权出质登记后，其质权人发生了变更，能申请办理股权出质变更登记吗？",
+    "reference_answer": "股权出质登记后，质权人发生了变更，不能申请办理股权出质变更登记，应先办理该股权出质注销登记后再签订新的质押合同办理股权出质设立登记。",
+    "expected_doc_id": "modelscope-01fc01ab7f3dbdb1",
+    "trust_tier": "official_unverified",
+    "answer": "股权出质登记后，质权人发生了变更，不能申请办理股权出质变更登记。正确的做法是：先办理该股权出质注销登记，再签订新的质押合同，然后办理股权出质设立登记。[来源：股权出质登记后，其质权人发生了变更，能申请办理股权出质变更登记吗？#modelscope-01fc01ab7f3dbdb1-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-01fc01ab7f3dbdb1"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-01fc01ab7f3dbdb1",
+      "modelscope-0fa8c3d0cf088224",
+      "modelscope-0e38a494b1aca1ce",
+      "modelscope-02da74a78a2ffd51"
+    ],
+    "latency_ms": 6243
+  },
+  {
+    "id": "0200db2ae5a1fd2e",
+    "question": "危险化学品特种作业人员为什么需要高中以上文化程度？",
+    "reference_answer": "根据《特种作业人员安全技术培训考核管理规定》第四条，危险化学品特种作业人员除符合前款第一项、第二项、第四项和第五项规定的条件外，应当具备高中或者相当于高中及以上文化程度。",
+    "expected_doc_id": "modelscope-0200db2ae5a1fd2e",
+    "trust_tier": "official_unverified",
+    "answer": "根据《特种作业人员安全技术培训考核管理规定》第四条的规定，危险化学品特种作业人员应当具备高中或者相当于高中及以上文化程度。[来源：危险化学品特种作业人员为什么需要高中以上文化程度？#modelscope-0200db2ae5a1fd2e-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0200db2ae5a1fd2e"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0200db2ae5a1fd2e",
+      "modelscope-035a0daec2348471",
+      "modelscope-07de0fa0cef050ca",
+      "modelscope-0ea9dd16130465c0"
+    ],
+    "latency_ms": 8697
+  },
+  {
+    "id": "020461363fa96d7c",
+    "question": "“智能交通”具体是指什么？",
+    "reference_answer": "“智能交通”是指借助现代科技手段和设备，将各核心交通元素联通，实现信息互通与共享以及各交通元素的彼此协调、优化配置和高效使用，形成人、车和交通的一个高效协同环境，建立安全、高效、便捷和低碳的交通。",
+    "expected_doc_id": "modelscope-020461363fa96d7c",
+    "trust_tier": "official_unverified",
+    "answer": "“智能交通”是指借助现代科技手段和设备，将各核心交通元素联通，实现信息互通与共享以及各交通元素的彼此协调、优化配置和高效使用，形成人、车和交通的一个高效协同环境，建立安全、高效、便捷和低碳的交通。[来源：“智能交通”具体是指什么？#modelscope-020461363fa96d7c-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-020461363fa96d7c"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-020461363fa96d7c",
+      "modelscope-00672318bc4488c0",
+      "modelscope-0412bb7442e3f927",
+      "modelscope-07512640d3ad61bf"
+    ],
+    "latency_ms": 8668
+  },
+  {
+    "id": "020531f409ee8565",
+    "question": "江苏省泰州市“见一次面”的具体环节是什么？",
+    "reference_answer": "相关手续材料齐全后，到公积金中心及分中心、管理部业务窗口申请公积金贷款，借款人、共同借款人、保证人须当面签订贷款申请表、公积金贷款合同等书面协议",
+    "expected_doc_id": "modelscope-020531f409ee8565",
+    "trust_tier": "official_unverified",
+    "answer": "江苏省泰州市“见一次面”的具体环节是：在相关手续材料齐全后，到公积金中心及分中心、管理部业务窗口申请公积金贷款，借款人、共同借款人、保证人须当面签订贷款申请表、公积金贷款合同等书面协议。[来源：江苏省泰州市“见一次面”的具体环节是什么？#modelscope-020531f409ee8565-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-020531f409ee8565"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-020531f409ee8565",
+      "modelscope-0783ffdc92d25ff1",
+      "modelscope-0b81c7cf1f3bff4e",
+      "modelscope-02361a987b936ab2"
+    ],
+    "latency_ms": 9041
+  },
+  {
+    "id": "0218888515028cfa",
+    "question": "关于审核签发ATA单证册，ATA 单证册有什么作用？",
+    "reference_answer": "ATA单证册一方面替代了其他的报关单据；另一方面使持证人不必再向海关交纳押金或申请临时进口担保。在办理货物的报关手续时，持证人只需出示ATA单证册，由海关查验签注即可。",
+    "expected_doc_id": "modelscope-0218888515028cfa",
+    "trust_tier": "official_unverified",
+    "answer": "ATA单证册一方面替代了其他的报关单据；另一方面使持证人不必再向海关交纳押金或申请临时进口担保。在办理货物的报关手续时，持证人只需出示ATA单证册，由海关查验签注即可。[来源：关于审核签发ATA单证册，ATA 单证册有什么作用？#modelscope-0218888515028cfa-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0218888515028cfa"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0218888515028cfa",
+      "modelscope-0584c0c8d7812a2b",
+      "modelscope-00cbb2d656f91834",
+      "modelscope-0e04a8e341263588"
+    ],
+    "latency_ms": 7855
+  },
+  {
+    "id": "02361a987b936ab2",
+    "question": "在经济大盘稳住方面，湖南省出台了哪些政策措施？",
+    "reference_answer": "湖南省推出了稳经济“1+8”政策体系，包括稳工业26条、促服务业36条。",
+    "expected_doc_id": "modelscope-02361a987b936ab2",
+    "trust_tier": "official_unverified",
+    "answer": "湖南省在经济大盘稳住方面，推出了稳经济“1+8”政策体系，其中包括稳工业26条、促服务业36条。[来源：在经济大盘稳住方面，湖南省出台了哪些政策措施？#modelscope-02361a987b936ab2-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-02361a987b936ab2"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-02361a987b936ab2",
+      "modelscope-0d2af21d5987f767",
+      "modelscope-0a497f28cbe8a1bc",
+      "modelscope-0b81c7cf1f3bff4e"
+    ],
+    "latency_ms": 9051
+  },
+  {
+    "id": "0239164c617b8805",
+    "question": "关于河道管理范围内有关活动（不含河道采砂）审批，有关活动内容发生设计变更，需要再次报批吗？",
+    "reference_answer": "需要。由项目业主自行编制或委托有资质的第三方编制方案变更论证报告，报原审批部门审批变更方案。",
+    "expected_doc_id": "modelscope-0239164c617b8805",
+    "trust_tier": "official_unverified",
+    "answer": "需要。由项目业主自行编制或委托有资质的第三方编制方案变更论证报告，报原审批部门审批变更方案。[来源：关于河道管理范围内有关活动（不含河道采砂）审批，有关活动内容发生设计变更，需要再次报批吗？#modelscope-0239164c617b8805-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0239164c617b8805"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0239164c617b8805",
+      "modelscope-0aadc0ab70d124a6",
+      "modelscope-09948b585d816db5",
+      "modelscope-07e1d40ec1f0ef9b"
+    ],
+    "latency_ms": 9482
+  },
+  {
+    "id": "02521678f0afc8ee",
+    "question": "该银行当年中长期外债规模已全部用完，因业务需要还需一定的外债规模，是否可以申请调增规模？有无申请时间限制？",
+    "reference_answer": "可以申请调增。在当年12月31日前，外资银行可通过有关省级发展改革委向我委申请调增中长期外债规模。",
+    "expected_doc_id": "modelscope-02521678f0afc8ee",
+    "trust_tier": "official_unverified",
+    "answer": "可以申请调增。在当年12月31日前，外资银行可通过有关省级发展改革委向我委申请调增中长期外债规模。[来源：该银行当年中长期外债规模已全部用完，因业务需要还需一定的外债规模，是否可以申请调增规模？有无申请时间限制？#modelscope-02521678f0afc8ee-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-02521678f0afc8ee"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-02521678f0afc8ee",
+      "modelscope-0acd9eea020ae39d",
+      "modelscope-0a1f1d64efc43c15",
+      "modelscope-0e3fac0e11098371"
+    ],
+    "latency_ms": 11699
+  },
+  {
+    "id": "026a5158c85dd5cc",
+    "question": "江苏省常州市初学、增学机动车驾驶证一共考试几个科目？",
+    "reference_answer": "车辆管理所应当按照预约的考场和时间安排考试。申请人科目一考试合格后，可以预约科目二或者科目三道路驾驶技能考试。有条件的地方，申请人可以同时预约科目二、科目三道路驾驶技能考试，预约成功后可以连续进行考试。科目二、科目三道路驾驶技能考试均合格后，申请人可以当日参加科目三安全文明驾驶常识考试。",
+    "expected_doc_id": "modelscope-026a5158c85dd5cc",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，江苏省常州市初学、增学机动车驾驶证考试包括：科目一、科目二、科目三道路驾驶技能考试，以及科目三安全文明驾驶常识考试，共四个科目。[来源：江苏省常州市初学、增学机动车驾驶证一共考试几个科目？#modelscope-026a5158c85dd5cc-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-026a5158c85dd5cc"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-026a5158c85dd5cc",
+      "modelscope-0f32347bbc62482e",
+      "modelscope-0412bb7442e3f927",
+      "modelscope-0836c137daa31504"
+    ],
+    "latency_ms": 10416
+  },
+  {
+    "id": "02b25b4da6fa0ad7",
+    "question": "成立基金会的条件？",
+    "reference_answer": "为特定的公益目的而设立；全国性公募基金会的原始基金不低于800万元人民币，地方性公募基金会的原始基金不低于400万元人民币，非公募基金会的原始基金不低于200万元人民币，原始基金必须为到账货币资金；有规范的名称、章程、组织机构以及与其开展活动相适应的专职工作人员；有固定的住所；能够独立承担民事责任。",
+    "expected_doc_id": "modelscope-02b25b4da6fa0ad7",
+    "trust_tier": "official_unverified",
+    "answer": "成立基金会需要满足以下条件：\n1. 为特定的公益目的而设立；\n2. 原始基金要求：全国性公募基金会不低于800万元人民币，地方性公募基金会不低于400万元人民币，非公募基金会不低于200万元人民币，且原始基金必须为到账货币资金；\n3. 有规范的名称、章程、组织机构以及与其开展活动相适应的专职工作人员；\n4. 有固定的住所；\n5. 能够独立承担民事责任。\n\n[来源：成立基金会的条件？#modelscope-02b25b4da6fa0ad7-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-02b25b4da6fa0ad7"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-02b25b4da6fa0ad7",
+      "modelscope-04baeb2bfe9dd99e",
+      "modelscope-0440cba15e5364a3",
+      "modelscope-05b2c9bb497cfbbc"
+    ],
+    "latency_ms": 8097
+  },
+  {
+    "id": "02b3f5aea8fb6699",
+    "question": "吉林省“四个转变”是什么？",
+    "reference_answer": "吉林省“四个转变”是指经济发展方式转变、转变增长方式、转变管理方式、转变政府职能。",
+    "expected_doc_id": "modelscope-02b3f5aea8fb6699",
+    "trust_tier": "official_unverified",
+    "answer": "吉林省“四个转变”是指经济发展方式转变、转变增长方式、转变管理方式、转变政府职能。[来源：吉林省“四个转变”是什么？#modelscope-02b3f5aea8fb6699-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-02b3f5aea8fb6699"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-02b3f5aea8fb6699",
+      "modelscope-033086c9eac23244",
+      "modelscope-00672318bc4488c0",
+      "modelscope-0f496fb87484b610"
+    ],
+    "latency_ms": 7537
+  },
+  {
+    "id": "02da74a78a2ffd51",
+    "question": "办理音像制品或电子出版物复制单位变更名称、业务范围、兼并、合并或者分立审批业务时，《复制单位设立变更申请表》在什么地方下载？",
+    "reference_answer": "登陆湖南省新闻出版广电局官网，从行政审批表格栏下载，并按表格末尾备注要求如实填写（建议在电脑上填写）。",
+    "expected_doc_id": "modelscope-02da74a78a2ffd51",
+    "trust_tier": "official_unverified",
+    "answer": "办理音像制品或电子出版物复制单位变更名称、业务范围、兼并、合并或者分立审批业务时，《复制单位设立变更申请表》可登陆湖南省新闻出版广电局官网，从行政审批表格栏下载，并按表格末尾备注要求如实填写（建议在电脑上填写）。[来源：办理音像制品或电子出版物复制单位变更名称、业务范围、兼并、合并或者分立审批业务时，《复制单位设立变更申请表》在什么地方下载？#modelscope-02da74a78a2ffd51-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-02da74a78a2ffd51"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-02da74a78a2ffd51",
+      "modelscope-0239164c617b8805",
+      "modelscope-0e38a494b1aca1ce",
+      "modelscope-0fa8c3d0cf088224"
+    ],
+    "latency_ms": 7145
+  },
+  {
+    "id": "0305f4f2f6cec4b5",
+    "question": "洛阳、兰考、新郑、禹州被列为国家新型城镇化试点，这对当地的发展有何影响？",
+    "reference_answer": "洛阳、兰考、新郑、禹州被列为国家新型城镇化试点，这有助于推动当地城市化进程，提升城市品质，促进经济发展。",
+    "expected_doc_id": "modelscope-0305f4f2f6cec4b5",
+    "trust_tier": "official_unverified",
+    "answer": "洛阳、兰考、新郑、禹州被列为国家新型城镇化试点，这有助于推动当地城市化进程，提升城市品质，促进经济发展。[来源：洛阳、兰考、新郑、禹州被列为国家新型城镇化试点，这对当地的发展有何影响？#modelscope-0305f4f2f6cec4b5-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0305f4f2f6cec4b5"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0305f4f2f6cec4b5",
+      "modelscope-030f37a625cb169f",
+      "modelscope-0013dac3c691ab11",
+      "modelscope-07b7f48c88f4c16f"
+    ],
+    "latency_ms": 7659
+  },
+  {
+    "id": "030f37a625cb169f",
+    "question": "河南省有哪些措施来推进城镇的发展？",
+    "reference_answer": "河南省有加快郑州国家中心城市建设，深化航空港区体制机制重塑改革，构建主城区与航空港区双核引领发展格局等措施。",
+    "expected_doc_id": "modelscope-030f37a625cb169f",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，河南省推进城镇发展的措施包括：\n\n1. 加快郑州国家中心城市建设，深化航空港区体制机制重塑改革，构建主城区与航空港区双核引领发展格局。[来源：河南省有哪些措施来推进城镇的发展？#modelscope-030f37a625cb169f-0000]\n\n2. 洛阳、兰考、新郑、禹州被列为国家新型城镇化试点，这有助于推动当地城市化进程，提升城市品质，促进经济发展。[来源：洛阳、兰考、新郑、禹州被列为国家新型城镇化试点，这对当地的发展有何影响？#modelscope-0305f4f2f6cec4b5-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0305f4f2f6cec4b5",
+      "modelscope-030f37a625cb169f"
+    ],
+    "citation_count": 2,
+    "retrieved_doc_ids": [
+      "modelscope-030f37a625cb169f",
+      "modelscope-06c738984920c0b6",
+      "modelscope-0b81c7cf1f3bff4e",
+      "modelscope-0305f4f2f6cec4b5"
+    ],
+    "latency_ms": 9554
+  },
+  {
+    "id": "033086c9eac23244",
+    "question": "四大片区的概念是什么？",
+    "reference_answer": "四大片区是指我省秦巴山区、乌蒙山区、大小凉山彝区、高原藏区等四大连片特困地区。",
+    "expected_doc_id": "modelscope-033086c9eac23244",
+    "trust_tier": "official_unverified",
+    "answer": "四大片区是指我省秦巴山区、乌蒙山区、大小凉山彝区、高原藏区等四大连片特困地区。[来源：四大片区的概念是什么？#modelscope-033086c9eac23244-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-033086c9eac23244"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-033086c9eac23244",
+      "modelscope-02b3f5aea8fb6699",
+      "modelscope-0dfa7653c563f394",
+      "modelscope-0da112be639cb0f0"
+    ],
+    "latency_ms": 8712
+  },
+  {
+    "id": "035a0daec2348471",
+    "question": "什么情况下需要提供继续教育证明？",
+    "reference_answer": "取得职业资格证书的人员，自资格证书签发之日起一年后申请初始注册的，需要提供继续教育证明。",
+    "expected_doc_id": "modelscope-035a0daec2348471",
+    "trust_tier": "official_unverified",
+    "answer": "取得职业资格证书的人员，自资格证书签发之日起一年后申请初始注册的，需要提供继续教育证明。[来源：什么情况下需要提供继续教育证明？#modelscope-035a0daec2348471-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-035a0daec2348471"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-035a0daec2348471",
+      "modelscope-041ae8e5b9cedac8",
+      "modelscope-03a2c8f504b59776",
+      "modelscope-0a1d6406f052c8ed"
+    ],
+    "latency_ms": 6370
+  },
+  {
+    "id": "037ea2765e688de6",
+    "question": "肥料登记证已过有效期，是否可以继续办理？",
+    "reference_answer": "肥料登记证有效期满没有提出续展申请的，视为撤销登记。登记证有效期满后提出续展登记申请的，应重新办理登记。",
+    "expected_doc_id": "modelscope-037ea2765e688de6",
+    "trust_tier": "official_unverified",
+    "answer": "肥料登记证已过有效期，不可以直接续展办理。根据相关规定，有效期满后提出续展登记申请的，应重新办理登记。如果有效期满前没有提出续展申请，则视为撤销登记。[来源：肥料登记证已过有效期，是否可以继续办理？#modelscope-037ea2765e688de6-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-037ea2765e688de6"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-037ea2765e688de6",
+      "modelscope-00bdf553cd019123",
+      "modelscope-062247cdaa69b7f2",
+      "modelscope-07de0fa0cef050ca"
+    ],
+    "latency_ms": 6681
+  },
+  {
+    "id": "039249e338dc44b8",
+    "question": "营改增的具体内容是什么？",
+    "reference_answer": "营改增是指缴纳营业税的应税项目改成缴纳增值税。",
+    "expected_doc_id": "modelscope-039249e338dc44b8",
+    "trust_tier": "official_unverified",
+    "answer": "营改增是指缴纳营业税的应税项目改成缴纳增值税。[来源：营改增的具体内容是什么？#modelscope-039249e338dc44b8-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-039249e338dc44b8"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-039249e338dc44b8",
+      "modelscope-00672318bc4488c0",
+      "modelscope-0c007a34f07bf767",
+      "modelscope-0401aae814d4b73d"
+    ],
+    "latency_ms": 6088
+  },
+  {
+    "id": "03a2c8f504b59776",
+    "question": "婴幼儿配方乳粉产品配方注册证书有效期届满需要延续的，需要提前多久申请出具婴幼儿配方乳粉延续注册意见书？",
+    "reference_answer": "婴幼儿配方乳粉产品配方注册证书有效期届满需要延续的，申请人应当在注册证书有效期届满6个月前向国家食品药品监督管理总局提出延续注册申请。建议提前8个月左右申请出具婴幼儿配方乳粉延续注册意见书，以便顺利办理延续。",
+    "expected_doc_id": "modelscope-03a2c8f504b59776",
+    "trust_tier": "official_unverified",
+    "answer": "婴幼儿配方乳粉产品配方注册证书有效期届满需要延续的，申请人应当在注册证书有效期届满6个月前向国家食品药品监督管理总局提出延续注册申请。建议提前8个月左右申请出具婴幼儿配方乳粉延续注册意见书，以便顺利办理延续。[来源：婴幼儿配方乳粉产品配方注册证书有效期届满需要延续的，需要提前多久申请出具婴幼儿配方乳粉延续注册意见书？#modelscope-03a2c8f504b59776-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-03a2c8f504b59776"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-03a2c8f504b59776",
+      "modelscope-035a0daec2348471",
+      "modelscope-037ea2765e688de6",
+      "modelscope-07de0fa0cef050ca"
+    ],
+    "latency_ms": 8487
+  },
+  {
+    "id": "03d311fed66d6447",
+    "question": "对外合作专营权如何取得？",
+    "reference_answer": "对外合作专营权需要去商务部申请，具体申请方式请咨询商务部。",
+    "expected_doc_id": "modelscope-03d311fed66d6447",
+    "trust_tier": "official_unverified",
+    "answer": "对外合作专营权需要去商务部申请，具体申请方式请咨询商务部。[来源：对外合作专营权如何取得？#modelscope-03d311fed66d6447-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-03d311fed66d6447"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-03d311fed66d6447",
+      "modelscope-082c40b79aff4549",
+      "modelscope-0440cba15e5364a3",
+      "modelscope-0bf2528e3f2adeb9"
+    ],
+    "latency_ms": 8152
+  },
+  {
+    "id": "0401aae814d4b73d",
+    "question": "四川省政府提出的“支持国有资本参与战略性产业发展，支持国有企业依托主业做大实体经济，加快提升国有企业核心竞争力和盈利能力”具体指的是什么？",
+    "reference_answer": "这些措施指的是支持国有资本参与战略性产业发展，支持国有企业依托主业做大实体经济，加快提升国有企业核心竞争力和盈利能力。",
+    "expected_doc_id": "modelscope-0401aae814d4b73d",
+    "trust_tier": "official_unverified",
+    "answer": "四川省政府提出的“支持国有资本参与战略性产业发展，支持国有企业依托主业做大实体经济，加快提升国有企业核心竞争力和盈利能力”具体指的是：支持国有资本参与战略性产业发展，支持国有企业依托主业做大实体经济，加快提升国有企业核心竞争力和盈利能力。[来源：四川省政府提出的“支持国有资本参与战略性产业发展，支持国有企业依托主业做大实体经济，加快提升国有企业核心竞争力和盈利能力”具体指的是什么？#modelscope-0401aae814d4b73d-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0401aae814d4b73d"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0401aae814d4b73d",
+      "modelscope-0cf2ba6a2f254457",
+      "modelscope-053db019cedfeb14",
+      "modelscope-074545073f58229d"
+    ],
+    "latency_ms": 8535
+  },
+  {
+    "id": "0412bb7442e3f927",
+    "question": "申请北京市道路客运经营驾驶员资格认可，对驾驶证有何要求？",
+    "reference_answer": "按照 《道路运输从业人员管理规定》，取得相应的机动车驾驶证1年以上",
+    "expected_doc_id": "modelscope-0412bb7442e3f927",
+    "trust_tier": "official_unverified",
+    "answer": "申请北京市道路客运经营驾驶员资格认可，需要取得相应的机动车驾驶证1年以上。[来源：申请北京市道路客运经营驾驶员资格认可，对驾驶证有何要求？#modelscope-0412bb7442e3f927-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0412bb7442e3f927"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0412bb7442e3f927",
+      "modelscope-035a0daec2348471",
+      "modelscope-0584c0c8d7812a2b",
+      "modelscope-0836c137daa31504"
+    ],
+    "latency_ms": 7336
+  },
+  {
+    "id": "041ae8e5b9cedac8",
+    "question": "吉林省境外就业和对外劳务合作人员换发技能人员职业资格证书需要提交什么材料？",
+    "reference_answer": "电子版本人近期六个月内免冠小二寸白底彩色证件照片； 2、职业资格证书原件。",
+    "expected_doc_id": "modelscope-041ae8e5b9cedac8",
+    "trust_tier": "official_unverified",
+    "answer": "电子版本人近期六个月内免冠小二寸白底彩色证件照片以及职业资格证书原件。[来源：吉林省境外就业和对外劳务合作人员换发技能人员职业资格证书需要提交什么材料？#modelscope-041ae8e5b9cedac8-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-041ae8e5b9cedac8"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-041ae8e5b9cedac8",
+      "modelscope-035a0daec2348471",
+      "modelscope-0440cba15e5364a3",
+      "modelscope-057dc158a4eb03c7"
+    ],
+    "latency_ms": 7130
+  },
+  {
+    "id": "0440cba15e5364a3",
+    "question": "外国企业常驻代表机构设立登记申请人提交材料真实性的要求？",
+    "reference_answer": "申请人提交的材料必须真实、有效，提交虚假材料或者采取其他欺诈手段隐瞒重要事实，取得登记的，由登记机关依照相关法律法规予以处罚。",
+    "expected_doc_id": "modelscope-0440cba15e5364a3",
+    "trust_tier": "official_unverified",
+    "answer": "申请人提交的材料必须真实、有效。提交虚假材料或者采取其他欺诈手段隐瞒重要事实，取得登记的，由登记机关依照相关法律法规予以处罚。[来源：外国企业常驻代表机构设立登记申请人提交材料真实性的要求？#modelscope-0440cba15e5364a3-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0440cba15e5364a3"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0440cba15e5364a3",
+      "modelscope-05b36edf07199075",
+      "modelscope-0ed3a888559dc4bb",
+      "modelscope-0bf2528e3f2adeb9"
+    ],
+    "latency_ms": 7838
+  },
+  {
+    "id": "04baeb2bfe9dd99e",
+    "question": "申请社会团体成立应当具体的条件？",
+    "reference_answer": "成立社会团体，应当具备下列条件：（一）有50个以上的个人会员或者30个以上的单位会员；个人会员、单位会员混合组成的，会员总数不得少于50个；（二）有规范的名称和相应的组织机构；（三）有固定的住所；（四）有与其业务活动相适应的专职工作人员；（五）有合法的资产和经费来源，全国性的社会团体有１０万元以上活动资金，地方性的社会团体和跨行政区域的社会团体有３万元以上活动资金；（六）有独立承担民事责任的能力。",
+    "expected_doc_id": "modelscope-04baeb2bfe9dd99e",
+    "trust_tier": "official_unverified",
+    "answer": "成立社会团体，应当具备下列条件：\n\n（一）有50个以上的个人会员或者30个以上的单位会员；个人会员、单位会员混合组成的，会员总数不得少于50个；  \n（二）有规范的名称和相应的组织机构；  \n（三）有固定的住所；  \n（四）有与其业务活动相适应的专职工作人员；  \n（五）有合法的资产和经费来源，全国性的社会团体有10万元以上活动资金，地方性的社会团体和跨行政区域的社会团体有3万元以上活动资金；  \n（六）有独立承担民事责任的能力。  \n\n[来源：申请社会团体成立应当具体的条件？#modelscope-04baeb2bfe9dd99e-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-04baeb2bfe9dd99e"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-04baeb2bfe9dd99e",
+      "modelscope-02b25b4da6fa0ad7",
+      "modelscope-0b0e9905d5b62ea0",
+      "modelscope-0440cba15e5364a3"
+    ],
+    "latency_ms": 8124
+  },
+  {
+    "id": "04c956278272d5c9",
+    "question": "四川省什么是“法律七进”？",
+    "reference_answer": "四川的“法律七进”是指通过法律进机关、进学校、进乡村、进社区、进寺庙、进企业、进单位等七个方面，推广法律知识，提高公众法律意识。",
+    "expected_doc_id": "modelscope-04c956278272d5c9",
+    "trust_tier": "official_unverified",
+    "answer": "四川省的“法律七进”是指通过法律进机关、进学校、进乡村、进社区、进寺庙、进企业、进单位等七个方面，推广法律知识，提高公众法律意识。[来源：四川省什么是“法律七进”？#modelscope-04c956278272d5c9-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-04c956278272d5c9"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-04c956278272d5c9",
+      "modelscope-0401aae814d4b73d",
+      "modelscope-0aafd32232f264bc",
+      "modelscope-06ac0c5dd29ba69f"
+    ],
+    "latency_ms": 7046
+  },
+  {
+    "id": "051629d773703912",
+    "question": "在公路旁边新建或改建房屋交通部门有何规定和要求？",
+    "reference_answer": "《公路安全保护条例》第十三条规定：在公路建筑控制区内，除公路保护需要外，禁止修建建筑物和地面构筑物；公路建筑控制区划定前已经合法修建的不得扩建，因公路建设或者保障公路运行安全等原因需要拆除的应当依法给予补偿；第十一条规定：县级以上地方人民政府应当根据保障公路运行安全和节约用地的原则以及公路发展的需要，组织交通运输、国土资源等部门划定公路建筑控制区的范围。公路建筑控制区的范围，从公路用地外缘起向外的距离标准为：（一）国道不少于20米；（二）省道不少于15米；（三）县道不少于10米；（四）乡道不少于5米。属于高速公路的，公路建筑控制区的范围从公路用地外缘起向外的距离标准不少于30米。公路弯道内侧、互通立交以及平面交叉道口的建筑控制区范围根据安全视距等要求确定。",
+    "expected_doc_id": "modelscope-051629d773703912",
+    "trust_tier": "official_unverified",
+    "answer": "在公路旁边新建或改建房屋，根据《公路安全保护条例》的规定，需要遵守以下要求：\n\n1. 在公路建筑控制区内，除公路保护需要外，禁止修建建筑物和地面构筑物。公路建筑控制区划定前已经合法修建的不得扩建，因公路建设或者保障公路运行安全等原因需要拆除的，应当依法给予补偿。\n\n2. 公路建筑控制区的范围，从公路用地外缘起向外的距离标准为：\n   - 国道不少于20米\n   - 省道不少于15米\n   - 县道不少于10米\n   - 乡道不少于5米\n   - 属于高速公路的，不少于30米\n   - 公路弯道内侧、互通立交以及平面交叉道口的建筑控制区范围根据安全视距等要求确定。\n\n[来源：在公路旁边新建或改建房屋交通部门有何规定和要求？#modelscope-051629d773703912-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-051629d773703912"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-051629d773703912",
+      "modelscope-0a54c0a98a41204a",
+      "modelscope-0412bb7442e3f927",
+      "modelscope-0239164c617b8805"
+    ],
+    "latency_ms": 8853
+  },
+  {
+    "id": "05168a907bd9c832",
+    "question": "中国网络法治建设的重难点有哪些？",
+    "reference_answer": "中国网络法治建设的重难点包括：依法治网的重要原则、治理网络空间乱象、加强网络安全保障、创新网络法治治理体系、加强网络法治宣传教育、加强网络法治研究教育、搭建多形式、多渠道、多层次网络法治国际交流平台。",
+    "expected_doc_id": "modelscope-05168a907bd9c832",
+    "trust_tier": "official_unverified",
+    "answer": "中国网络法治建设的重难点包括：依法治网的重要原则、治理网络空间乱象、加强网络安全保障、创新网络法治治理体系、加强网络法治宣传教育、加强网络法治研究教育、搭建多形式、多渠道、多层次网络法治国际交流平台。[来源：中国网络法治建设的重难点有哪些？#modelscope-05168a907bd9c832-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-05168a907bd9c832"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-05168a907bd9c832",
+      "modelscope-04c956278272d5c9",
+      "modelscope-0fe3d516f450cc49",
+      "modelscope-0b81c7cf1f3bff4e"
+    ],
+    "latency_ms": 8840
+  },
+  {
+    "id": "053883812338d248",
+    "question": "全国重点文物保护单位建设控制地带内建设工程设计方案审批全国重点文物保护单位建设控制地带内建设工程设计方案编制或审批的依据是什么？",
+    "reference_answer": "编制或审批的依据包括全国重点文物保护单位建设控制地带内建筑高度、体量、色彩等建设控制指标。建设控制地带内建设工程项目应符合相关的建设控制要求。",
+    "expected_doc_id": "modelscope-053883812338d248",
+    "trust_tier": "official_unverified",
+    "answer": "编制或审批的依据包括全国重点文物保护单位建设控制地带内建筑高度、体量、色彩等建设控制指标。建设控制地带内建设工程项目应符合相关的建设控制要求。[来源：全国重点文物保护单位建设控制地带内建设工程设计方案审批全国重点文物保护单位建设控制地带内建设工程设计方案编制或审批的依据是什么？#modelscope-053883812338d248-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-053883812338d248"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-053883812338d248",
+      "modelscope-08d17a1a30fba807",
+      "modelscope-0239164c617b8805",
+      "modelscope-0aafd32232f264bc"
+    ],
+    "latency_ms": 9314
+  },
+  {
+    "id": "053db019cedfeb14",
+    "question": "四川省政府如何扩大有效需求？",
+    "reference_answer": "四川省政府抓项目促投资。省委、省政府抢抓战略机遇，超前谋划，强力推动一批利当前、管长远的重大项目。加强投资运行调度，建立“三库一表”工作制度，用好“红黑榜”，实施基础设施等重点领域补短板三年行动。四川时代动力电池一期二期等项目竣工投产，三到六期项目加快推进，七到十期项目成功签约，宜宾基地将成为全球最大的单体动力电池生产基地。绵泸高铁内自泸段建成通车，毗河供水工程一期建成通水，川藏铁路四川段全线开工建设，成达万、成自宜等高铁加快推进，时代吉利动力电池、白鹤滩—浙江特高压输电工程等项目开工建设，全社会固定资产投资规模持续扩大。",
+    "expected_doc_id": "modelscope-053db019cedfeb14",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，四川省政府通过抓项目促投资来扩大有效需求。具体措施包括：省委、省政府抢抓战略机遇，超前谋划，强力推动一批利当前、管长远的重大项目；加强投资运行调度，建立“三库一表”工作制度，用好“红黑榜”，实施基础设施等重点领域补短板三年行动；四川时代动力电池一期二期等项目竣工投产，三到六期项目加快推进，七到十期项目成功签约，宜宾基地将成为全球最大的单体动力电池生产基地；绵泸高铁内自泸段建成通车，毗河供水工程一期建成通水，川藏铁路四川段全线开工建设，成达万、成自宜等高铁加快推进，时代吉利动力电池、白鹤滩—浙江特高压输电工程等项目开工建设，全社会固定资产投资规模持续扩大。[来源：四川省政府如何扩大有效需求？#modelscope-053db019cedfeb14-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-053db019cedfeb14"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-053db019cedfeb14",
+      "modelscope-0cf2ba6a2f254457",
+      "modelscope-0401aae814d4b73d",
+      "modelscope-0aafd32232f264bc"
+    ],
+    "latency_ms": 8125
+  },
+  {
+    "id": "057bbba46f7eb8c6",
+    "question": "关于戒毒所信息查询，如何给在成都强戒所内的人员汇款？",
+    "reference_answer": "通过邮局汇款的方式，注明：双流区西航港学府路二段9号 成都强制隔离戒毒所X大队XX收。",
+    "expected_doc_id": "modelscope-057bbba46f7eb8c6",
+    "trust_tier": "official_unverified",
+    "answer": "可以通过邮局汇款的方式，汇款时在备注中注明：双流区西航港学府路二段9号 成都强制隔离戒毒所X大队XX收。[来源：关于戒毒所信息查询，如何给在成都强戒所内的人员汇款？#modelscope-057bbba46f7eb8c6-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-057bbba46f7eb8c6"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-057bbba46f7eb8c6",
+      "modelscope-06ac0c5dd29ba69f",
+      "modelscope-0b529f010d1a56b3",
+      "modelscope-0440cba15e5364a3"
+    ],
+    "latency_ms": 11728
+  },
+  {
+    "id": "057dc158a4eb03c7",
+    "question": "准备申请材料应当注意哪些问题？",
+    "reference_answer": "（1）所有测绘资质申请事项均需由申请单位通过测绘资质管理信息系统（以下简称资质系统）填报，所有申请材料均需通过资质系统报送，原则上不接收纸质申请材料。 （2）上传到资质系统的材料均应为原件彩色扫描件，关键信息清晰易辨，不得对扫描件进行篡改、伪造。 （3）根据审查工作需要，可以要求申请单位提供申请材料的纸质原件以供查验。",
+    "expected_doc_id": "modelscope-057dc158a4eb03c7",
+    "trust_tier": "official_unverified",
+    "answer": "准备申请材料时应当注意以下问题：\n\n（1）所有测绘资质申请事项均需由申请单位通过测绘资质管理信息系统（以下简称资质系统）填报，所有申请材料均需通过资质系统报送，原则上不接收纸质申请材料。  \n（2）上传到资质系统的材料均应为原件彩色扫描件，关键信息清晰易辨，不得对扫描件进行篡改、伪造。  \n（3）根据审查工作需要，可以要求申请单位提供申请材料的纸质原件以供查验。  \n[来源：准备申请材料应当注意哪些问题？#modelscope-057dc158a4eb03c7-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-057dc158a4eb03c7"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-057dc158a4eb03c7",
+      "modelscope-0440cba15e5364a3",
+      "modelscope-07e1d40ec1f0ef9b",
+      "modelscope-0bf2528e3f2adeb9"
+    ],
+    "latency_ms": 8191
+  },
+  {
+    "id": "0584c0c8d7812a2b",
+    "question": "国际海上运输业务经营审批—国际班轮运输业务申请书是否有固定模板？",
+    "reference_answer": "无固定模板，企业结合自身实际情况，写清楚需要申请的项目名称，并加盖企业公章即可。",
+    "expected_doc_id": "modelscope-0584c0c8d7812a2b",
+    "trust_tier": "official_unverified",
+    "answer": "国际海上运输业务经营审批—国际班轮运输业务申请书没有固定模板，企业结合自身实际情况，写清楚需要申请的项目名称，并加盖企业公章即可。[来源：国际海上运输业务经营审批—国际班轮运输业务申请书是否有固定模板？#modelscope-0584c0c8d7812a2b-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0584c0c8d7812a2b"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0584c0c8d7812a2b",
+      "modelscope-0440cba15e5364a3",
+      "modelscope-0bf2528e3f2adeb9",
+      "modelscope-0aadc0ab70d124a6"
+    ],
+    "latency_ms": 6908
+  },
+  {
+    "id": "05b2c9bb497cfbbc",
+    "question": "企业申请研发补贴的条件和流程是怎样的？",
+    "reference_answer": "企业申请研发补贴需提交研发项目计划书、预算报告及研发成果展示，经科技部门审核后根据规定发放补贴。",
+    "expected_doc_id": "modelscope-05b2c9bb497cfbbc",
+    "trust_tier": "official_unverified",
+    "answer": "企业申请研发补贴需提交研发项目计划书、预算报告及研发成果展示，经科技部门审核后根据规定发放补贴。[来源：企业申请研发补贴的条件和流程是怎样的？#modelscope-05b2c9bb497cfbbc-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-05b2c9bb497cfbbc"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-05b2c9bb497cfbbc",
+      "modelscope-057dc158a4eb03c7",
+      "modelscope-0440cba15e5364a3",
+      "modelscope-0bf2528e3f2adeb9"
+    ],
+    "latency_ms": 6961
+  },
+  {
+    "id": "05b36edf07199075",
+    "question": "向外国申请专利保密审查有哪几种方式可以提出向外国申请专利保密审查请求？都需要提交哪些文件？提出时机是什么？申请方式有哪些？",
+    "reference_answer": "1.随专利申请 提交的文件：向外国申请专利保密审查请求书 提出时机：向外国提交申请的六个月前，申请专利的同时或之后均可以提出 申请方式：纸件、电子 2.直接向外申请 提交的文件：向外国申请专利保密审查请求书+技术方案说明书+委托书（委托代理时） 提出时机：向外国提交申请的六个月前提出 申请方式：纸件 3.PCT申请 提交的文件：中国局可以受理的合格的PCT申请文件（默认提出） 申请方式：纸件、电子",
+    "expected_doc_id": "modelscope-05b36edf07199075",
+    "trust_tier": "official_unverified",
+    "answer": "向外国申请专利保密审查有以下三种方式，具体需要提交的文件、提出时机和申请方式如下：\n\n1. **随专利申请提出**  \n   - **提交文件**：向外国申请专利保密审查请求书  \n   - **提出时机**：向外国提交申请的六个月前，申请专利的同时或之后均可以提出  \n   - **申请方式**：纸件、电子  \n   [来源：向外国申请专利保密审查有哪几种方式可以提出向外国申请专利保密审查请求？都需要提交哪些文件？提出时机是什么？申请方式有哪些？#modelscope-05b36edf07199075-0000]\n\n2. **直接向外申请**  \n   - **提交文件**：向外国申请专利保密审查请求书 + 技术方案说明书 + 委托书（委托代理时）  \n   - **提出时机**：向外国提交申请的六个月前提出  \n   - **申请方式**：纸件  \n   [来源：同上]\n\n3. **PCT申请**  \n   - **提交文件**：中国局可以受理的合格的PCT申请文件（默认提出）  \n   - **提出时机**：知识库中未明确提及，通常需符合PCT相关规定  \n   - **申请方式**：纸件、电子  \n   [来源：同上]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-05b36edf07199075"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-05b36edf07199075",
+      "modelscope-0440cba15e5364a3",
+      "modelscope-057dc158a4eb03c7",
+      "modelscope-03d311fed66d6447"
+    ],
+    "latency_ms": 10614
+  },
+  {
+    "id": "05d0b866b14bace6",
+    "question": "安徽省直生育保险参保人是否需要选择生育定点医疗机构？",
+    "reference_answer": "需要。参保女职工确诊怀孕领取生殖服务证后，可自愿选择一家省直生育保险定点医疗机构办理登记。参保人登记确定后，在登记的定点医疗机构进行产检、分娩，发生的符合生育保险政策规定的生育医疗费用，由省医保中心与定点医院结算，不符合生育保险政策规定的生育医疗费用，由个人直接与定点服务机构结算。未办理登记发生的产前检查及生育医疗费用生育保险基金不予支付。",
+    "expected_doc_id": "modelscope-05d0b866b14bace6",
+    "trust_tier": "official_unverified",
+    "answer": "需要。安徽省直生育保险参保女职工确诊怀孕领取生殖服务证后，可自愿选择一家省直生育保险定点医疗机构办理登记。登记后在定点医疗机构进行产检和分娩，符合政策的生育医疗费用由省医保中心与医院结算；未登记发生的费用不予支付。[来源：安徽省直生育保险参保人是否需要选择生育定点医疗机构？#modelscope-05d0b866b14bace6-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-05d0b866b14bace6"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-05d0b866b14bace6",
+      "modelscope-0914f63ab52137e3",
+      "modelscope-07b36fba857f1dd5",
+      "modelscope-0134ac71363b5826"
+    ],
+    "latency_ms": 8389
+  },
+  {
+    "id": "062247cdaa69b7f2",
+    "question": "代理合同或者协议的有效期如何规定？",
+    "reference_answer": "代理合同或者协议的有效期应涵盖登记证持有人或备案申请人责任和义务的有效期，有效期满前应续展。",
+    "expected_doc_id": "modelscope-062247cdaa69b7f2",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，代理合同或者协议的有效期应涵盖登记证持有人或备案申请人责任和义务的有效期，有效期满前应续展。[来源：代理合同或者协议的有效期如何规定？#modelscope-062247cdaa69b7f2-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-062247cdaa69b7f2"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-062247cdaa69b7f2",
+      "modelscope-0aadf409bd13670d",
+      "modelscope-0a1f1d64efc43c15",
+      "modelscope-0e611272ef94cb3e"
+    ],
+    "latency_ms": 7590
+  },
+  {
+    "id": "062d4281f437c78b",
+    "question": "进口种子种源免税标注确认（种畜禽）进口种畜禽是否必须附系谱资料？",
+    "reference_answer": "根据《中华人民共和国农业部公告》（第2460号）规定，申请从境外引进种猪及精液的，应提供出口国家或者地区法定机构或企业出具的相关个体格式规范、记录完整的三个世代系谱资料，系谱资料应提供综合育种值指数。申请从境外引进种牛及冷冻精液和胚胎的，应提供出口国家（地区）法定机构或企业出具的相关个体格式规范、记录完整的三个世代系谱资料。申请从境外引进种鸡纯系的，应提供出口国家或者地区法定机构或企业出具的格式规范、记录完整的四个世代系谱资料。",
+    "expected_doc_id": "modelscope-062d4281f437c78b",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，进口种畜禽必须附系谱资料。具体规定如下：\n\n- 申请从境外引进种猪及精液的，应提供出口国家或者地区法定机构或企业出具的相关个体格式规范、记录完整的三个世代系谱资料，并应提供综合育种值指数。\n- 申请从境外引进种牛及冷冻精液和胚胎的，应提供出口国家（地区）法定机构或企业出具的相关个体格式规范、记录完整的三个世代系谱资料。\n- 申请从境外引进种鸡纯系的，应提供出口国家或者地区法定机构或企业出具的格式规范、记录完整的四个世代系谱资料。\n\n[来源：进口种子种源免税标注确认（种畜禽）进口种畜禽是否必须附系谱资料？#modelscope-062d4281f437c78b-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-062d4281f437c78b"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-062d4281f437c78b",
+      "modelscope-0440cba15e5364a3",
+      "modelscope-07c39556ac61d3c8",
+      "modelscope-00fc8fe986d178f8"
+    ],
+    "latency_ms": 9343
+  },
+  {
+    "id": "0667d59354c5c3f3",
+    "question": "身在国外，可以把护照寄回国内换照吗？",
+    "reference_answer": "人在国外，应向中国驻外使领馆申请换照，不能委托亲友在国内办理。同样，如人在国内，也不能将护照寄到国外向中国驻外使领馆办理。",
+    "expected_doc_id": "modelscope-0667d59354c5c3f3",
+    "trust_tier": "official_unverified",
+    "answer": "身在国外，不能将护照寄回国内换照。根据相关规定，人在国外应向中国驻外使领馆申请换照，不能委托亲友在国内办理。[来源：身在国外，可以把护照寄回国内换照吗？#modelscope-0667d59354c5c3f3-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0667d59354c5c3f3"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0667d59354c5c3f3",
+      "modelscope-041ae8e5b9cedac8",
+      "modelscope-0b28a375eeb14e5f",
+      "modelscope-0b529f010d1a56b3"
+    ],
+    "latency_ms": 8193
+  },
+  {
+    "id": "0693ce490a636e0d",
+    "question": "在过去五年中，广东在科技和产业创新方面取得了哪些成就？",
+    "reference_answer": "广东全力打造具有全球影响力的科技和产业创新高地，实施制造业高质量发展“六大工程”，培育20个战略性产业集群，形成8个万亿元级产业集群。研发经费支出约4200亿元、研发人员数量、发明专利有效量、PCT国际专利申请量均居全国首位，广东正成长为国家重要创新动力源。",
+    "expected_doc_id": "modelscope-0693ce490a636e0d",
+    "trust_tier": "official_unverified",
+    "answer": "广东在科技和产业创新方面取得了以下成就：全力打造具有全球影响力的科技和产业创新高地，实施制造业高质量发展“六大工程”，培育20个战略性产业集群，形成8个万亿元级产业集群；研发经费支出约4200亿元，研发人员数量、发明专利有效量、PCT国际专利申请量均居全国首位，广东正成长为国家重要创新动力源。[来源：在过去五年中，广东在科技和产业创新方面取得了哪些成就？#modelscope-0693ce490a636e0d-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0693ce490a636e0d"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0693ce490a636e0d",
+      "modelscope-0ac02e78b78f9eab",
+      "modelscope-074545073f58229d",
+      "modelscope-00ecbd2d8b5cd8e3"
+    ],
+    "latency_ms": 8545
+  },
+  {
+    "id": "0695bd8565fee8dd",
+    "question": "天津市政府关于教育方面的内容有哪些？",
+    "reference_answer": "政务天津市政府要注重教育的普惠性，基本实现城乡基础教育一体化，市财政对教育的投入明显高于财政经常性收入增长幅度，义务教育完成率达到98%以上，高中阶段教育普及率超过95%，高等教育毛入学率超过60%，新增劳动力平均受教育年限超过15年。",
+    "expected_doc_id": "modelscope-0695bd8565fee8dd",
+    "trust_tier": "official_unverified",
+    "answer": "天津市政府关于教育方面的内容包括：注重教育的普惠性，基本实现城乡基础教育一体化，市财政对教育的投入明显高于财政经常性收入增长幅度，义务教育完成率达到98%以上，高中阶段教育普及率超过95%，高等教育毛入学率超过60%，新增劳动力平均受教育年限超过15年。[来源：天津市政府关于教育方面的内容有哪些？#modelscope-0695bd8565fee8dd-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0695bd8565fee8dd"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0695bd8565fee8dd",
+      "modelscope-00672318bc4488c0",
+      "modelscope-0a83d42e28988b66",
+      "modelscope-00d4449287f80295"
+    ],
+    "latency_ms": 8376
+  },
+  {
+    "id": "06aad3dfca8d2c1b",
+    "question": "工伤医疗费用涉及第三方的如何报销？",
+    "reference_answer": "获得第三方赔偿后再向社会机构申报工伤人员应当承担的责任部分；经人民法院判决后仍得不到赔偿的，经人民法院出具终止或中止执行文书的，可向社保机构申请先行支付。",
+    "expected_doc_id": "modelscope-06aad3dfca8d2c1b",
+    "trust_tier": "official_unverified",
+    "answer": "工伤医疗费用涉及第三方时，需要先获得第三方赔偿，再向社保机构申报工伤人员应当承担的责任部分。如果经人民法院判决后仍得不到赔偿，并且人民法院出具了终止或中止执行文书的，可向社保机构申请先行支付。[来源：工伤医疗费用涉及第三方的如何报销？#modelscope-06aad3dfca8d2c1b-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-06aad3dfca8d2c1b"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-06aad3dfca8d2c1b",
+      "modelscope-0134ac71363b5826",
+      "modelscope-09a8c3aa59dd8edb",
+      "modelscope-0c007a34f07bf767"
+    ],
+    "latency_ms": 9253
+  },
+  {
+    "id": "06ac0c5dd29ba69f",
+    "question": "四川省在疫情防控方面采取了哪些措施来保障人们的健康安全？",
+    "reference_answer": "四川省在疫情防控方面采取了建立联防联控工作机制、启动突发公共卫生事件I级响应、成立应对疫情工作领导小组、设立应急指挥部并下设13个工作组、全面加强统一指挥、同时间赛跑、与病魔较量、运用大数据和网格化管理、充分发挥基层组织作用、迅速查找并控制传染源、切断传播途径、加强专业化防控、细化社会化防控措施、强化首站首问责任、信息收集、卫生检疫、隔离观察、医疗救治等工作无缝衔接、对境外入川人员实现从“国门”到“家门”的闭环管理、春节后实施的差异化防控策略、统筹推进疫情防控和经济社会发展、实施分区分级防控、出台精准防控100条措施、在做好疫情防控同时抓好春耕生产、灵活安排企业复工复产、加强群众生活生产物资调度储备和市场监管、严厉打击涉疫违法行为等措施来保障人们的健康安全。",
+    "expected_doc_id": "modelscope-06ac0c5dd29ba69f",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，四川省在疫情防控方面采取了以下措施来保障人们的健康安全：\n\n- 建立联防联控工作机制，启动突发公共卫生事件I级响应，成立应对疫情工作领导小组，设立应急指挥部并下设13个工作组，全面加强统一指挥。[来源：四川省在疫情防控方面采取了哪些措施来保障人们的健康安全？#modelscope-06ac0c5dd29ba69f-0000]\n- 运用大数据和网格化管理，充分发挥基层组织作用，迅速查找并控制传染源，切断传播途径。[来源：四川省在疫情防控方面采取了哪些措施来保障人们的健康安全？#modelscope-06ac0c5dd29ba69f-0000]\n- 加强专业化防控，细化社会化防控措施，强化首站首问责任，做好信息收集、卫生检疫、隔离观察、医疗救治等工作无缝衔接。[来源：四川省在疫情防控方面采取了哪些措施来保障人们的健康安全？#modelscope-06ac0c5dd29ba69f-0000]\n- 对境外入川人员实现从“国门”到“家门”的闭环管理。[来源：四川省在疫情防控方面采取了哪些措施来保障人们的健康安全？#modelscope-06ac0c5dd29ba69f-0000]\n- 春节后实施差异化防控策略，统筹推进疫情防控和经济社会发展，实施分区分级防控，出台精准防控100条措施。[来源：四川省在疫情防控方面采取了哪些措施来保障人们的健康安全？#modelscope-06ac0c5dd29ba69f-0000]\n- 在做好疫情防控同时抓好春耕生产，灵活安排企业复工复产，加强群众生活生产物资调度储备和市场监管，严厉打击涉疫违法行为。[来源：四川省在疫情防控方面采取了哪些措施来保障人们的健康安全？#modelscope-06ac0c5dd29ba69f-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-06ac0c5dd29ba69f"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-06ac0c5dd29ba69f",
+      "modelscope-0aafd32232f264bc",
+      "modelscope-04c956278272d5c9",
+      "modelscope-01da51863bb3d983"
+    ],
+    "latency_ms": 11797
+  },
+  {
+    "id": "06c738984920c0b6",
+    "question": "河南省有哪些具体的经济措施来推动制造业的发展？",
+    "reference_answer": "河南省有加快装备制造业智能转型，扩大工业母机、智能机器人、高端仪器仪表等产业规模，创建国家级制造业创新中心等措施。",
+    "expected_doc_id": "modelscope-06c738984920c0b6",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，河南省推动制造业发展的具体经济措施包括：加快装备制造业智能转型，扩大工业母机、智能机器人、高端仪器仪表等产业规模，以及创建国家级制造业创新中心。[来源：河南省有哪些具体的经济措施来推动制造业的发展？#modelscope-06c738984920c0b6-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-06c738984920c0b6"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-06c738984920c0b6",
+      "modelscope-030f37a625cb169f",
+      "modelscope-0b81c7cf1f3bff4e",
+      "modelscope-0401aae814d4b73d"
+    ],
+    "latency_ms": 7881
+  },
+  {
+    "id": "06d95695a3d11564",
+    "question": "深圳市如何加强生态环境保护？",
+    "reference_answer": "深圳市在生态环境保护方面，实施大气、水、土壤污染防治三大行动计划，完成造林绿化工程，推进生态文明建设。",
+    "expected_doc_id": "modelscope-06d95695a3d11564",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，深圳市在加强生态环境保护方面，实施大气、水、土壤污染防治三大行动计划，完成造林绿化工程，推进生态文明建设。[来源：深圳市如何加强生态环境保护？#modelscope-06d95695a3d11564-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-06d95695a3d11564"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-06d95695a3d11564",
+      "modelscope-01e52b1cf5b53b84",
+      "modelscope-0a497f28cbe8a1bc",
+      "modelscope-00d4449287f80295"
+    ],
+    "latency_ms": 7606
+  },
+  {
+    "id": "06dead39decc4c46",
+    "question": "江苏省无锡市具体办理地点在哪？",
+    "reference_answer": "可至无锡市各区级的劳动就业管理中心办理。",
+    "expected_doc_id": "modelscope-06dead39decc4c46",
+    "trust_tier": "official_unverified",
+    "answer": "可至无锡市各区级的劳动就业管理中心办理。[来源：江苏省无锡市具体办理地点在哪？#modelscope-06dead39decc4c46-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-06dead39decc4c46"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-06dead39decc4c46",
+      "modelscope-02da74a78a2ffd51",
+      "modelscope-07b6d42f91eaa402",
+      "modelscope-0b529f010d1a56b3"
+    ],
+    "latency_ms": 7720
+  },
+  {
+    "id": "06e1c41c7d84d984",
+    "question": "在新疆什么是“丝绸之路经济带”？",
+    "reference_answer": "丝绸之路经济带是中国与中亚、西亚、东南亚、南亚地区共同打造的多层次、多渠道对外开放合作平台，旨在通过共性政策推动、利用开放平台、拓展开放空间，推动“五通”取得实质性进展，实现“五国”共同繁荣发展。",
+    "expected_doc_id": "modelscope-06e1c41c7d84d984",
+    "trust_tier": "official_unverified",
+    "answer": "丝绸之路经济带是中国与中亚、西亚、东南亚、南亚地区共同打造的多层次、多渠道对外开放合作平台，旨在通过共性政策推动、利用开放平台、拓展开放空间，推动“五通”取得实质性进展，实现“五国”共同繁荣发展。[来源：在新疆什么是“丝绸之路经济带”？#modelscope-06e1c41c7d84d984-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-06e1c41c7d84d984"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-06e1c41c7d84d984",
+      "modelscope-090d99c4e088965f",
+      "modelscope-07512640d3ad61bf",
+      "modelscope-033086c9eac23244"
+    ],
+    "latency_ms": 6464
+  },
+  {
+    "id": "074545073f58229d",
+    "question": "山东省的“大力发展新型研发机构”具体指哪些方面？",
+    "reference_answer": "山东省的“大力发展新型研发机构”是指推动科技型中小企业达到3万家，高新技术企业达到2.3万家，培育科技领军企业200家，以及加强与大院大所合作，推进中科院济南科创城建设，加快打造领航型企业，梯次培育瞪羚、独角兽、单项冠军企业等。",
+    "expected_doc_id": "modelscope-074545073f58229d",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，山东省的“大力发展新型研发机构”具体包括：推动科技型中小企业达到3万家，高新技术企业达到2.3万家，培育科技领军企业200家，以及加强与大院大所合作，推进中科院济南科创城建设，加快打造领航型企业，梯次培育瞪羚、独角兽、单项冠军企业等。[来源：山东省的“大力发展新型研发机构”具体指哪些方面？#modelscope-074545073f58229d-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-074545073f58229d"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-074545073f58229d",
+      "modelscope-0013dac3c691ab11",
+      "modelscope-0f496fb87484b610",
+      "modelscope-0401aae814d4b73d"
+    ],
+    "latency_ms": 8198
+  },
+  {
+    "id": "07512640d3ad61bf",
+    "question": "在新疆什么是“实施乡村建设行动”？",
+    "reference_answer": "实施乡村建设行动”是政务材料中提到的一项工作，旨在深入推动新型城镇化建设，有序推进撤地设市、撤县设市，因地制宜开展撤乡设镇、乡改街道工作，加快城镇基础设施和公共服务设施建设，加强城市公共交通、市政设施、地下管网、停车场等建设，加强绿色城市、智慧城市、人文城市建设，提高城市治理能力，完善城乡融合发展体制机制，推动城乡要素平等交换、双向流动，城乡基础设施统一规划、建设和管理，促进基础设施向农村延伸、公共服务向农村拓展、资源要素向农村倾斜、现代文明向农村辐射，构建工农互促、城乡互补、协调发展、共同繁荣的新型工农城乡关系。",
+    "expected_doc_id": "modelscope-07512640d3ad61bf",
+    "trust_tier": "official_unverified",
+    "answer": "在新疆，“实施乡村建设行动”是一项旨在深入推动新型城镇化建设的工作，具体包括有序推进撤地设市、撤县设市，因地制宜开展撤乡设镇、乡改街道工作，加快城镇基础设施和公共服务设施建设，加强城市公共交通、市政设施、地下管网、停车场等建设，加强绿色城市、智慧城市、人文城市建设，提高城市治理能力，完善城乡融合发展体制机制，推动城乡要素平等交换、双向流动，城乡基础设施统一规划、建设和管理，促进基础设施向农村延伸、公共服务向农村拓展、资源要素向农村倾斜、现代文明向农村辐射，构建工农互促、城乡互补、协调发展、共同繁荣的新型工农城乡关系。[来源：在新疆什么是“实施乡村建设行动”？#modelscope-07512640d3ad61bf-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07512640d3ad61bf"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-07512640d3ad61bf",
+      "modelscope-090d99c4e088965f",
+      "modelscope-06e1c41c7d84d984",
+      "modelscope-07f0edfc4a98b7f2"
+    ],
+    "latency_ms": 8359
+  },
+  {
+    "id": "0783ffdc92d25ff1",
+    "question": "江苏省在“十一五”时期是如何统筹兼顾、协调发展的？",
+    "reference_answer": "江苏省在“十一五”时期提出了统筹兼顾、协调发展的理念，实现经济、政治、文化和社会建设的协调发展。具体措施包括：优化产业结构，实现经济结构的战略性调整；统筹城乡发展，实现城乡一体化的可持续发展；统筹区域发展，实现区域经济一体化；统筹人与自然的关系，实现生态文明建设的可持续发展。",
+    "expected_doc_id": "modelscope-0783ffdc92d25ff1",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，江苏省在“十一五”时期提出了统筹兼顾、协调发展的理念，实现经济、政治、文化和社会建设的协调发展。具体措施包括：优化产业结构，实现经济结构的战略性调整；统筹城乡发展，实现城乡一体化的可持续发展；统筹区域发展，实现区域经济一体化；统筹人与自然的关系，实现生态文明建设的可持续发展。[来源：江苏省在“十一五”时期是如何统筹兼顾、协调发展的？#modelscope-0783ffdc92d25ff1-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0783ffdc92d25ff1"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0783ffdc92d25ff1",
+      "modelscope-0d2af21d5987f767",
+      "modelscope-02361a987b936ab2",
+      "modelscope-0a83d42e28988b66"
+    ],
+    "latency_ms": 7922
+  },
+  {
+    "id": "078da7a9670da0dd",
+    "question": "上海市政府如何推进“五个中心”建设？",
+    "reference_answer": "上海市政府积极推进“五个中心”建设，包括开工建设硬X射线自由电子激光装置、基本建成软X射线自由电子激光装置、成立国家集成电路制造业创新中心、脑与类脑研究中心等、阿尔茨海默症治疗新药、高光谱综合观测卫星等一批科技创新成果相继问世。",
+    "expected_doc_id": "modelscope-078da7a9670da0dd",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，上海市政府推进“五个中心”建设的措施包括：开工建设硬X射线自由电子激光装置、基本建成软X射线自由电子激光装置、成立国家集成电路制造业创新中心、脑与类脑研究中心等，以及阿尔茨海默症治疗新药、高光谱综合观测卫星等一批科技创新成果相继问世。[来源：上海市政府如何推进“五个中心”建设？#modelscope-078da7a9670da0dd-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-078da7a9670da0dd"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-078da7a9670da0dd",
+      "modelscope-091a1dfdde520450",
+      "modelscope-00d4449287f80295",
+      "modelscope-0c007a34f07bf767"
+    ],
+    "latency_ms": 9212
+  },
+  {
+    "id": "07b14578b7587e45",
+    "question": "网上打印的失业保险个人参保证明包含哪些内容？",
+    "reference_answer": "《湖南省省本级失业保险个人缴费证明》包含参保人基本信息、缴费信息、人员异动信息、享受失业保险待遇信息、技能提升补贴信息等情况，能详实的反映缴费人的参保缴费情况。",
+    "expected_doc_id": "modelscope-07b14578b7587e45",
+    "trust_tier": "official_unverified",
+    "answer": "《湖南省省本级失业保险个人缴费证明》包含参保人基本信息、缴费信息、人员异动信息、享受失业保险待遇信息、技能提升补贴信息等情况，能详实地反映缴费人的参保缴费情况。[来源：网上打印的失业保险个人参保证明包含哪些内容？#modelscope-07b14578b7587e45-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07b14578b7587e45"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-07b14578b7587e45",
+      "modelscope-07b36fba857f1dd5",
+      "modelscope-0bec0dd8cbd6f3a1",
+      "modelscope-0b46e882337fe66f"
+    ],
+    "latency_ms": 8023
+  },
+  {
+    "id": "07b36fba857f1dd5",
+    "question": "参保信息打印必须现场办理吗？",
+    "reference_answer": "参保信息打印既可以省医保局窗口现场打印，也可以在安徽政务服务网实名注册后，找到相应的模块自行打印。",
+    "expected_doc_id": "modelscope-07b36fba857f1dd5",
+    "trust_tier": "official_unverified",
+    "answer": "参保信息打印不需要必须现场办理，可以通过线上方式自行打印。[来源：参保信息打印必须现场办理吗？#modelscope-07b36fba857f1dd5-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07b36fba857f1dd5"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-07b36fba857f1dd5",
+      "modelscope-07b14578b7587e45",
+      "modelscope-0b529f010d1a56b3",
+      "modelscope-0a8bca9690f9b4c7"
+    ],
+    "latency_ms": 6589
+  },
+  {
+    "id": "07b6d42f91eaa402",
+    "question": "北京市昌平区创业开业指导办理地点在哪？",
+    "reference_answer": "北京市昌平区昌盛路12号乐华仕健康产业园昌平人力资源公共服务中心5号楼二层1、2号窗口",
+    "expected_doc_id": "modelscope-07b6d42f91eaa402",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库信息，北京市昌平区创业开业指导办理地点为：北京市昌平区昌盛路12号乐华仕健康产业园昌平人力资源公共服务中心5号楼二层1、2号窗口。[来源：北京市昌平区创业开业指导办理地点在哪？#modelscope-07b6d42f91eaa402-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07b6d42f91eaa402"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-07b6d42f91eaa402",
+      "modelscope-06dead39decc4c46",
+      "modelscope-0412bb7442e3f927",
+      "modelscope-02da74a78a2ffd51"
+    ],
+    "latency_ms": 7073
+  },
+  {
+    "id": "07b6eeaf010060c4",
+    "question": "什么是住房公积金的缴存？",
+    "reference_answer": "住房公积金缴存是指：单位办理登记、开户后，将单位应为职工缴存的和职工个人应缴存的住房公积金一起存入职工个人住房公积金账户中。实际操作中建议单位将登记、开户和缴存三件事一次办妥。",
+    "expected_doc_id": "modelscope-07b6eeaf010060c4",
+    "trust_tier": "official_unverified",
+    "answer": "住房公积金的缴存是指：单位办理登记、开户后，将单位应为职工缴存的和职工个人应缴存的住房公积金一起存入职工个人住房公积金账户中。实际操作中建议单位将登记、开户和缴存三件事一次办妥。[来源：什么是住房公积金的缴存？#modelscope-07b6eeaf010060c4-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07b6eeaf010060c4"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-07b6eeaf010060c4",
+      "modelscope-0dad51d45ef2a9ce",
+      "modelscope-0f2959a775d0ef45",
+      "modelscope-0b2468029fbb5efe"
+    ],
+    "latency_ms": 10124
+  },
+  {
+    "id": "07b7f48c88f4c16f",
+    "question": "云南省哪些措施来推进城市更新？",
+    "reference_answer": "云南省推进城市更新，加快城镇化进程，是带动经济发展方式转变的重要突破口，要把城市更新作为重大民生工程和发展工程，加快以人为核心的新型城镇化，推动城市可持续发展。",
+    "expected_doc_id": "modelscope-07b7f48c88f4c16f",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，云南省推进城市更新的措施主要包括：将城市更新作为重大民生工程和发展工程，加快以人为核心的新型城镇化，推动城市可持续发展。[来源：云南省哪些措施来推进城市更新？#modelscope-07b7f48c88f4c16f-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07b7f48c88f4c16f"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-07b7f48c88f4c16f",
+      "modelscope-030f37a625cb169f",
+      "modelscope-0f496fb87484b610",
+      "modelscope-0013dac3c691ab11"
+    ],
+    "latency_ms": 9105
+  },
+  {
+    "id": "07bfc7e17f16164a",
+    "question": "海南省如何建设现代服务业？",
+    "reference_answer": "海南省建设现代服务业主要包括夯实实体经济基础，形成旅游业、现代服务业、高新技术产业、热带特色高效农业“3+1”产业发展格局，加快国际旅游消费中心建设，实施质量优先、全域旅游策略，推进港航一体化等。",
+    "expected_doc_id": "modelscope-07bfc7e17f16164a",
+    "trust_tier": "official_unverified",
+    "answer": "海南省建设现代服务业主要包括夯实实体经济基础，形成旅游业、现代服务业、高新技术产业、热带特色高效农业“3+1”产业发展格局，加快国际旅游消费中心建设，实施质量优先、全域旅游策略，推进港航一体化等。[来源：海南省如何建设现代服务业？#modelscope-07bfc7e17f16164a-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07bfc7e17f16164a"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-07bfc7e17f16164a",
+      "modelscope-00ecbd2d8b5cd8e3",
+      "modelscope-06c738984920c0b6",
+      "modelscope-0e64c3de5df5c822"
+    ],
+    "latency_ms": 9259
+  },
+  {
+    "id": "07c39556ac61d3c8",
+    "question": "怎样以个人名义申办单位的实验动物许可证？",
+    "reference_answer": "应注册后登录“在线办理”将“项目名称”中填写为“XXX申办XXXX单位实验动物生产（使用）许可证核发”。",
+    "expected_doc_id": "modelscope-07c39556ac61d3c8",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，以个人名义申办单位的实验动物许可证，应注册后登录“在线办理”，将“项目名称”中填写为“XXX申办XXXX单位实验动物生产（使用）许可证核发”。[来源：怎样以个人名义申办单位的实验动物许可证？#modelscope-07c39556ac61d3c8-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07c39556ac61d3c8"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-07c39556ac61d3c8",
+      "modelscope-0e38a494b1aca1ce",
+      "modelscope-0ed3a888559dc4bb",
+      "modelscope-0bf2528e3f2adeb9"
+    ],
+    "latency_ms": 9834
+  },
+  {
+    "id": "07d7323b00c75233",
+    "question": "浙江政府有哪些关于经济发展的措施？",
+    "reference_answer": "浙江政府有关于经济发展的措施，包括：一是推动经济发展，促进经济增长；二是优化产业结构，促进产业转型升级；三是发展高新技术产业，促进产业结构由传统农业向高新技术产业、服务业发展；四是推动区域协调发展，促进产业结构由内部竞争向区域合作发展转变；五是加大对企业的扶持力度，促进企业发展。",
+    "expected_doc_id": "modelscope-07d7323b00c75233",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，浙江政府关于经济发展的措施包括：\n\n- 推动经济发展，促进经济增长。[来源：浙江政府有哪些关于经济发展的措施？#modelscope-07d7323b00c75233-0000]\n- 优化产业结构，促进产业转型升级。[来源：浙江政府有哪些关于经济发展的措施？#modelscope-07d7323b00c75233-0000]\n- 发展高新技术产业，促进产业结构由传统农业向高新技术产业、服务业发展。[来源：浙江政府有哪些关于经济发展的措施？#modelscope-07d7323b00c75233-0000]\n- 推动区域协调发展，促进产业结构由内部竞争向区域合作发展转变。[来源：浙江政府有哪些关于经济发展的措施？#modelscope-07d7323b00c75233-0000]\n- 加大对企业的扶持力度，促进企业发展。[来源：浙江政府有哪些关于经济发展的措施？#modelscope-07d7323b00c75233-0000]\n\n此外，浙江还推进“供给侧结构性改革”，通过改革调整经济结构，提高生产要素质量和利用效率，提升经济发展的质量和效益。[来源：浙江政府“供给侧结构性改革”是指什么？#modelscope-0aedcd02e2448928-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07d7323b00c75233",
+      "modelscope-0aedcd02e2448928"
+    ],
+    "citation_count": 2,
+    "retrieved_doc_ids": [
+      "modelscope-07d7323b00c75233",
+      "modelscope-0aedcd02e2448928",
+      "modelscope-01e52b1cf5b53b84",
+      "modelscope-02361a987b936ab2"
+    ],
+    "latency_ms": 9073
+  },
+  {
+    "id": "07de0fa0cef050ca",
+    "question": "风险程度较高的化妆品新原料注册审批新原料完成注册备案后，化妆品新原料注册人、备案人还应当履行哪些义务？",
+    "reference_answer": "根据《条例》《办法》规定，化妆品新原料注册人、备案人对化妆品新原料的质量安全负责。已经取得注册、完成备案的化妆品新原料实行安全监测期制度，安全监测期内，化妆品新原料注册人、备案人应当密切关注新原料的安全使用情况，按照《规定》要求收集、整理新原料使用相关信息资料，编制《化妆品新原料安全监测年度报告》，在化妆品新原料安全监测每满一年前30个工作日内，通过信息服务平台向技术审评机构提交。 　　如化妆品新原料注册人、备案人发现新原料使用过程中存在《办法》规定应当向技术审评机构报告的情况，或其他认为需要报告的情形，应当立即按照《规定》要求编制《化妆品新原料安全风险控制报告》，通过信息服务平台向技术审评机构提交。",
+    "expected_doc_id": "modelscope-07de0fa0cef050ca",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，风险程度较高的化妆品新原料完成注册备案后，化妆品新原料注册人、备案人还应当履行以下义务：\n\n1. **对化妆品新原料的质量安全负责**，并实行安全监测期制度。在安全监测期内，应密切关注新原料的安全使用情况，按照《规定》要求收集、整理新原料使用相关信息资料，编制《化妆品新原料安全监测年度报告》，并在化妆品新原料安全监测每满一年前30个工作日内，通过信息服务平台向技术审评机构提交。\n\n2. **如发现新原料使用过程中存在《办法》规定应当向技术审评机构报告的情况，或其他认为需要报告的情形**，应当立即按照《规定》要求编制《化妆品新原料安全风险控制报告》，通过信息服务平台向技术审评机构提交。\n\n[来源：风险程度较高的化妆品新原料注册审批新原料完成注册备案后，化妆品新原料注册人、备案人还应当履行哪些义务？#modelscope-07de0fa0cef050ca-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07de0fa0cef050ca"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-07de0fa0cef050ca",
+      "modelscope-006c564e71d96005",
+      "modelscope-00bdf553cd019123",
+      "modelscope-0440cba15e5364a3"
+    ],
+    "latency_ms": 10200
+  },
+  {
+    "id": "07e1d40ec1f0ef9b",
+    "question": "提交申请时是否要提交《验收测量报告》？",
+    "reference_answer": "需要。按照《自然资源部海域海岛行政许可事项工作细则》（自然资办函〔2020〕1257号）有关规定，提交申请时需要提交《验收测量报告》。",
+    "expected_doc_id": "modelscope-07e1d40ec1f0ef9b",
+    "trust_tier": "official_unverified",
+    "answer": "需要。按照《自然资源部海域海岛行政许可事项工作细则》（自然资办函〔2020〕1257号）有关规定，提交申请时需要提交《验收测量报告》。\n\n[来源：提交申请时是否要提交《验收测量报告》？#modelscope-07e1d40ec1f0ef9b-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07e1d40ec1f0ef9b"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-07e1d40ec1f0ef9b",
+      "modelscope-057dc158a4eb03c7",
+      "modelscope-0440cba15e5364a3",
+      "modelscope-05b36edf07199075"
+    ],
+    "latency_ms": 8081
+  },
+  {
+    "id": "07f0edfc4a98b7f2",
+    "question": "陕西省陕西省政府如何深化农村改革？",
+    "reference_answer": "陕西省陕西省政府将深化农村改革，强化对农业的支持和保护。稳定以家庭承包经营为主、统分结合的双层经营体制。加快土地征用制度改革实行最严格的耕地保护制度。深化粮食流通体制改革，建立对农民的直接补贴制度，保护和调动种粮农民的积极性。积极稳妥地搞好农村信用社管理体制和产权制度改革试点，把农村信用社逐步改造成为农村社区服务的地方性金融组织。进一步深化农村税费改革，取消除烟叶外的农业特产税，逐年降低农业税税率。推广村财乡管模式，积极化解乡村债务。加强农业综合信息网络，搭建起服务农民的信息平台。",
+    "expected_doc_id": "modelscope-07f0edfc4a98b7f2",
+    "trust_tier": "official_unverified",
+    "answer": "陕西省陕西省政府深化农村改革的主要措施包括：稳定以家庭承包经营为主、统分结合的双层经营体制；加快土地征用制度改革，实行最严格的耕地保护制度；深化粮食流通体制改革，建立对农民的直接补贴制度；积极稳妥地搞好农村信用社管理体制和产权制度改革试点，逐步改造为服务农村社区的地方性金融组织；进一步深化农村税费改革，取消除烟叶外的农业特产税，逐年降低农业税税率；推广村财乡管模式，积极化解乡村债务；加强农业综合信息网络，搭建服务农民的信息平台。[来源：陕西省陕西省政府如何深化农村改革？#modelscope-07f0edfc4a98b7f2-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07f0edfc4a98b7f2"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-07f0edfc4a98b7f2",
+      "modelscope-01da51863bb3d983",
+      "modelscope-0dfa7653c563f394",
+      "modelscope-0ad4cf69acb37340"
+    ],
+    "latency_ms": 9121
+  },
+  {
+    "id": "07ff5d557c3cb232",
+    "question": "中国委托公证人资格（香港）审批去哪里提交材料？",
+    "reference_answer": "向中国法律服务（香港）有限公司申领委托公证人登记表。所有材料交香港公司一并报司法部。",
+    "expected_doc_id": "modelscope-07ff5d557c3cb232",
+    "trust_tier": "official_unverified",
+    "answer": "向中国法律服务（香港）有限公司申领委托公证人登记表，并将所有材料交至该公司，由该公司一并报送司法部。[来源：中国委托公证人资格（香港）审批去哪里提交材料？#modelscope-07ff5d557c3cb232-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-07ff5d557c3cb232"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-07ff5d557c3cb232",
+      "modelscope-0440cba15e5364a3",
+      "modelscope-05b36edf07199075",
+      "modelscope-057dc158a4eb03c7"
+    ],
+    "latency_ms": 7354
+  },
+  {
+    "id": "082c40b79aff4549",
+    "question": "煤层气对外合作专营权如何取得？",
+    "reference_answer": "煤层气对外合作专营权需要去商务部申请，具体申请方式请咨询商务部。",
+    "expected_doc_id": "modelscope-082c40b79aff4549",
+    "trust_tier": "official_unverified",
+    "answer": "煤层气对外合作专营权需要去商务部申请，具体申请方式请咨询商务部。[来源：煤层气对外合作专营权如何取得？#modelscope-082c40b79aff4549-0000][来源：对外合作专营权如何取得？#modelscope-03d311fed66d6447-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-03d311fed66d6447",
+      "modelscope-082c40b79aff4549"
+    ],
+    "citation_count": 2,
+    "retrieved_doc_ids": [
+      "modelscope-082c40b79aff4549",
+      "modelscope-03d311fed66d6447",
+      "modelscope-0950143d5798f430",
+      "modelscope-0aafd32232f264bc"
+    ],
+    "latency_ms": 7294
+  },
+  {
+    "id": "0836c137daa31504",
+    "question": "补领机动车驾驶证能否在非驾驶证核发地车管所办理？",
+    "reference_answer": "补领机动车驾驶证可以在非驾驶证核发地车管所办理，仅需提交身份证证明办理。",
+    "expected_doc_id": "modelscope-0836c137daa31504",
+    "trust_tier": "official_unverified",
+    "answer": "补领机动车驾驶证可以在非驾驶证核发地车管所办理，仅需提交身份证证明办理。[来源：补领机动车驾驶证能否在非驾驶证核发地车管所办理？#modelscope-0836c137daa31504-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0836c137daa31504"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0836c137daa31504",
+      "modelscope-0f32347bbc62482e",
+      "modelscope-0e3fac0e11098371",
+      "modelscope-026a5158c85dd5cc"
+    ],
+    "latency_ms": 7892
+  },
+  {
+    "id": "0863e7bc7f2485ee",
+    "question": "宁夏回族自治区政府推进政务公开的？",
+    "reference_answer": "宁夏回族自治区政府应建立完善的政务公开工作机制，加强对政务公开工作的监督和评估，不断提升政务公开的质量和水平。",
+    "expected_doc_id": "modelscope-0863e7bc7f2485ee",
+    "trust_tier": "official_unverified",
+    "answer": "宁夏回族自治区政府应建立完善的政务公开工作机制，加强对政务公开工作的监督和评估，不断提升政务公开的质量和水平。[来源：宁夏回族自治区政府推进政务公开的？#modelscope-0863e7bc7f2485ee-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0863e7bc7f2485ee"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0863e7bc7f2485ee",
+      "modelscope-090d99c4e088965f",
+      "modelscope-01da51863bb3d983",
+      "modelscope-0e24ea02fc1614b1"
+    ],
+    "latency_ms": 8316
+  },
+  {
+    "id": "086cf7bc31092e44",
+    "question": "报名条件中专业工作年限如何计算？",
+    "reference_answer": "专业工作年限一般情况下是指报考人员从事本专业工作时间的总和，按满周年计算。全日制学历按毕业证书上的毕业时间算起，截止日期为考试报名年度当年年底；报名条件明确注明“XX学历毕业后从事XX专业工作满XX年”，专业工作年限须从取得符合报考条件的学历后（毕业后）时间算起，截止日期为考试报名年度当年年底。",
+    "expected_doc_id": "modelscope-086cf7bc31092e44",
+    "trust_tier": "official_unverified",
+    "answer": "专业工作年限一般情况下是指报考人员从事本专业工作时间的总和，按满周年计算。全日制学历按毕业证书上的毕业时间算起，截止日期为考试报名年度当年年底；报名条件明确注明“XX学历毕业后从事XX专业工作满XX年”，专业工作年限须从取得符合报考条件的学历后（毕业后）时间算起，截止日期为考试报名年度当年年底。[来源：报名条件中专业工作年限如何计算？#modelscope-086cf7bc31092e44-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-086cf7bc31092e44"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-086cf7bc31092e44",
+      "modelscope-0fe3d516f450cc49",
+      "modelscope-04baeb2bfe9dd99e",
+      "modelscope-015125c1919be6d9"
+    ],
+    "latency_ms": 8064
+  },
+  {
+    "id": "08a27debd59c3d61",
+    "question": "新申请设置的实体医疗机构时是否同时可申请互联网医院？",
+    "reference_answer": "新申请设置的实体医疗机构拟同时将互联网医院作为第二名称的，应在依法申请医疗机构设置时提交的设置医疗机构申请书中注明，并在设置可行性研究报告中写明建立互联网医院的有关情况。如与第三方机构合作建立互联网医院信息平台，应提交合作协议。",
+    "expected_doc_id": "modelscope-08a27debd59c3d61",
+    "trust_tier": "official_unverified",
+    "answer": "新申请设置的实体医疗机构可以同时申请互联网医院。具体操作是：拟将互联网医院作为第二名称的，应在依法申请医疗机构设置时，在提交的设置医疗机构申请书中注明，并在设置可行性研究报告中写明建立互联网医院的有关情况。如果与第三方机构合作建立互联网医院信息平台，还应提交合作协议。[来源：新申请设置的实体医疗机构时是否同时可申请互联网医院？#modelscope-08a27debd59c3d61-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-08a27debd59c3d61"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-08a27debd59c3d61",
+      "modelscope-0a8bca9690f9b4c7",
+      "modelscope-0914f63ab52137e3",
+      "modelscope-0134ac71363b5826"
+    ],
+    "latency_ms": 7746
+  },
+  {
+    "id": "08d17a1a30fba807",
+    "question": "关于市级文物保护单位的保护范围内进行其他建设工程或者爆破、钻探、挖掘等作业的许可，文物保护单位保护范围内可以进行建设工程吗？",
+    "reference_answer": "文物保护单位的保护范围内不得进行其他建设工程或者爆破、钻探、挖掘等作业。但是，因特殊情况需要在文物保护单位的保护范围内进行其他建设工程或者爆破、钻探、挖掘等作业的，必须保证文物保护单位的安全，并经核定公布该文物保护单位的人民政府批准，在批准前应当征得上一级人民政府文物行政部门同意。",
+    "expected_doc_id": "modelscope-08d17a1a30fba807",
+    "trust_tier": "official_unverified",
+    "answer": "文物保护单位的保护范围内不得进行其他建设工程或者爆破、钻探、挖掘等作业。但是，因特殊情况需要在文物保护单位的保护范围内进行其他建设工程或者爆破、钻探、挖掘等作业的，必须保证文物保护单位的安全，并经核定公布该文物保护单位的人民政府批准，在批准前应当征得上一级人民政府文物行政部门同意。[来源：关于市级文物保护单位的保护范围内进行其他建设工程或者爆破、钻探、挖掘等作业的许可，文物保护单位保护范围内可以进行建设工程吗？#modelscope-08d17a1a30fba807-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-08d17a1a30fba807"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-08d17a1a30fba807",
+      "modelscope-053883812338d248",
+      "modelscope-057dc158a4eb03c7",
+      "modelscope-015125c1919be6d9"
+    ],
+    "latency_ms": 9037
+  },
+  {
+    "id": "08fa1c402214837a",
+    "question": "什么是呼包鄂国家自主创新示范区？",
+    "reference_answer": "呼包鄂国家自主创新示范区是中国内蒙古自治区呼伦贝尔市、包头市和鄂尔多斯市共同推进的一项国家战略，旨在构建一个具有国际竞争力的创新高地，推动地区经济高质量发展。",
+    "expected_doc_id": "modelscope-08fa1c402214837a",
+    "trust_tier": "official_unverified",
+    "answer": "呼包鄂国家自主创新示范区是中国内蒙古自治区呼伦贝尔市、包头市和鄂尔多斯市共同推进的一项国家战略，旨在构建一个具有国际竞争力的创新高地，推动地区经济高质量发展。[来源：什么是呼包鄂国家自主创新示范区？#modelscope-08fa1c402214837a-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-08fa1c402214837a"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-08fa1c402214837a",
+      "modelscope-0ac02e78b78f9eab",
+      "modelscope-0e64c3de5df5c822",
+      "modelscope-090d99c4e088965f"
+    ],
+    "latency_ms": 9109
+  },
+  {
+    "id": "090d99c4e088965f",
+    "question": "在新疆什么是“推动城乡融合发展”？",
+    "reference_answer": "推动城乡融合发展”是政务材料中提到的一项工作，旨在完善城乡融合发展体制机制，推动城乡要素平等交换、双向流动，城乡基础设施统一规划、建设和管理，促进基础设施向农村延伸、公共服务向农村拓展、资源要素向农村倾斜、现代文明向农村辐射，构建工农互促、城乡互补、协调发展、共同繁荣的新型工农城乡关系。",
+    "expected_doc_id": "modelscope-090d99c4e088965f",
+    "trust_tier": "official_unverified",
+    "answer": "在新疆，“推动城乡融合发展”是政务材料中提到的一项工作，旨在完善城乡融合发展体制机制，推动城乡要素平等交换、双向流动，城乡基础设施统一规划、建设和管理，促进基础设施向农村延伸、公共服务向农村拓展、资源要素向农村倾斜、现代文明向农村辐射，构建工农互促、城乡互补、协调发展、共同繁荣的新型工农城乡关系。[来源：在新疆什么是“推动城乡融合发展”？#modelscope-090d99c4e088965f-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-090d99c4e088965f"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-090d99c4e088965f",
+      "modelscope-07512640d3ad61bf",
+      "modelscope-06e1c41c7d84d984",
+      "modelscope-0013dac3c691ab11"
+    ],
+    "latency_ms": 9862
+  },
+  {
+    "id": "0914f63ab52137e3",
+    "question": "基本医疗保险参保人员享受门诊慢特病病种待遇认定的注意事项有哪些？",
+    "reference_answer": "本地委托定点医疗机构备案（不超过20个工作日）； 异地经办机构备案。鼓励将门诊慢特病病种待遇认定下沉到符合要求的定点医疗机构办理，由定点医疗机构“一站式”受理，经办机构对医疗机构认定情况进行监管。",
+    "expected_doc_id": "modelscope-0914f63ab52137e3",
+    "trust_tier": "official_unverified",
+    "answer": "基本医疗保险参保人员享受门诊慢特病病种待遇认定时，需要注意以下事项：\n\n- 本地参保人员可委托定点医疗机构进行备案，办理时限不超过20个工作日。\n- 异地参保人员需通过异地经办机构进行备案。\n- 鼓励将门诊慢特病病种待遇认定下沉到符合要求的定点医疗机构办理，由定点医疗机构“一站式”受理，经办机构对医疗机构的认定情况进行监管。\n\n[来源：基本医疗保险参保人员享受门诊慢特病病种待遇认定的注意事项有哪些？#modelscope-0914f63ab52137e3-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0914f63ab52137e3"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0914f63ab52137e3",
+      "modelscope-0c007a34f07bf767",
+      "modelscope-07b14578b7587e45",
+      "modelscope-0134ac71363b5826"
+    ],
+    "latency_ms": 8470
+  },
+  {
+    "id": "091a1dfdde520450",
+    "question": "上海市政府如何推动上海国际经济中心建设？",
+    "reference_answer": "上海市政府推动上海国际经济中心建设做出了以下努力：我们持续巩固来之不易的疫情防控成果，深入贯彻落实中央疫情防控优化措施，不断提升疫情防控科学精准水平，全力做好医疗救治特别是重症救治工作，进一步提升重点场所和机构的防疫能力，加快推动老年人疫苗接种，持续完善诊断、检测、救治和入境人员隔离等措施，最大程度保护人民生命安全和身体健康，最大限度减少疫情对经济社会发展的影响。",
+    "expected_doc_id": "modelscope-091a1dfdde520450",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，关于“上海市政府如何推动上海国际经济中心建设”这一问题，知识库中提供的回答实际上与疫情防控相关，并未直接涉及国际经济中心建设的具体措施。因此，当前知识库不足以回答您的问题，建议咨询其他权威来源获取信息。[来源：上海市政府如何推动上海国际经济中心建设？#modelscope-091a1dfdde520450-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-091a1dfdde520450"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-091a1dfdde520450",
+      "modelscope-078da7a9670da0dd",
+      "modelscope-00d4449287f80295",
+      "modelscope-0c007a34f07bf767"
+    ],
+    "latency_ms": 10478
+  },
+  {
+    "id": "0950143d5798f430",
+    "question": "广东省如何查询煤层气对外合作项目的办理进度？",
+    "reference_answer": "若您在材料接收阶段预留了联系人手机号，则在材料接收后，系统将自动根据办理过程变化情况向联系人手机推送短信。申请人也可以登录国家发展改革委门户网站“政务服务”频道、移动政务服务大厅查询，向政务服务大厅电话咨询或到政务服务大厅现场咨询。",
+    "expected_doc_id": "modelscope-0950143d5798f430",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，广东省查询煤层气对外合作项目办理进度的方法如下：若您在材料接收阶段预留了联系人手机号，则系统会随办理过程变化自动推送短信通知。您也可以登录国家发展改革委门户网站“政务服务”频道或移动政务服务大厅查询，或通过政务服务大厅电话咨询或到现场咨询。[来源：广东省如何查询煤层气对外合作项目的办理进度？#modelscope-0950143d5798f430-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0950143d5798f430"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0950143d5798f430",
+      "modelscope-082c40b79aff4549",
+      "modelscope-03d311fed66d6447",
+      "modelscope-0aafd32232f264bc"
+    ],
+    "latency_ms": 7891
+  },
+  {
+    "id": "09948b585d816db5",
+    "question": "太湖局江河、湖泊新建、改建或者扩大排污口审核哪些入河排污口设置审核需要到太湖流域东海海域生态环境监督管理局办理？",
+    "reference_answer": "在太湖流域片江河、湖泊新建、改建或者扩大入河排污口有下列情形的，入河排污口设置审核需要到太湖流域东海海域生态环境监督管理局办理：环境影响评价文件由国务院环境保护行政主管部门审批的建设项目需要设置入河排污口的；取水许可申请（水资源论证）文件由国务院水行政主管部门或者其流域管理机构审批的建设项目需要设置入河排污口的；河道管理范围内工程建设方案审查文件由水利部流域管理机构审批的建设项目需要设置入河排污口的；在水利部流域管理机构直接管理的河道（河段）、湖泊、水库设置入河排污口的。",
+    "expected_doc_id": "modelscope-09948b585d816db5",
+    "trust_tier": "official_unverified",
+    "answer": "在太湖流域片江河、湖泊新建、改建或者扩大入河排污口，有下列情形之一的，入河排污口设置审核需要到太湖流域东海海域生态环境监督管理局办理：\n\n1. 环境影响评价文件由国务院环境保护行政主管部门审批的建设项目需要设置入河排污口的；\n2. 取水许可申请（水资源论证）文件由国务院水行政主管部门或者其流域管理机构审批的建设项目需要设置入河排污口的；\n3. 河道管理范围内工程建设方案审查文件由水利部流域管理机构审批的建设项目需要设置入河排污口的；\n4. 在水利部流域管理机构直接管理的河道（河段）、湖泊、水库设置入河排污口的。\n\n[来源：太湖局江河、湖泊新建、改建或者扩大排污口审核哪些入河排污口设置审核需要到太湖流域东海海域生态环境监督管理局办理？#modelscope-09948b585d816db5-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-09948b585d816db5"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-09948b585d816db5",
+      "modelscope-07e1d40ec1f0ef9b",
+      "modelscope-0239164c617b8805",
+      "modelscope-0a54c0a98a41204a"
+    ],
+    "latency_ms": 8605
+  },
+  {
+    "id": "09a51614f86d216d",
+    "question": "中药保护初次保护审批4.初次保护申请上市后进行临床观察与新药Ⅲ期临床观察有什么不同？",
+    "reference_answer": "答：由于试验目的不同，中药保护申请重点探讨申报品种的临床疗效优势和特点，故组间比较可以从以下几个方面考虑： ①选择同类中成药为对照的，建议选择的对照药功能主治应与试验药的功能主治一致（以药品标准或说明书收载的内容为准），若无完全一致的对照药，可选择主治疾病相同，功能相近的； ②选择化学药为对照的品种，除进行主治疾病的比较外，建议再对主要症状的改善进行对比观察； ③选择中、西联合用药的品种，建议重点观察联合用药后是否体现出显著增效或减毒作用。",
+    "expected_doc_id": "modelscope-09a51614f86d216d",
+    "trust_tier": "official_unverified",
+    "answer": "答：由于试验目的不同，中药保护申请重点探讨申报品种的临床疗效优势和特点，故组间比较可以从以下几个方面考虑：①选择同类中成药为对照的，建议选择的对照药功能主治应与试验药的功能主治一致（以药品标准或说明书收载的内容为准），若无完全一致的对照药，可选择主治疾病相同，功能相近的；②选择化学药为对照的品种，除进行主治疾病的比较外，建议再对主要症状的改善进行对比观察；③选择中、西联合用药的品种，建议重点观察联合用药后是否体现出显著增效或减毒作用。[来源：中药保护初次保护审批4.初次保护申请上市后进行临床观察与新药Ⅲ期临床观察有什么不同？#modelscope-09a51614f86d216d-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-09a51614f86d216d"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-09a51614f86d216d",
+      "modelscope-0031b4be5fbf3ccd",
+      "modelscope-00bdf553cd019123",
+      "modelscope-07de0fa0cef050ca"
+    ],
+    "latency_ms": 9460
+  },
+  {
+    "id": "09a8c3aa59dd8edb",
+    "question": "异地就医如何报销？报销比例是多少？",
+    "reference_answer": "省外就医办理跨省异地就医备案后，在医疗机构可直接报销或回参保地医保经办机构报销。城乡居民医保报销比例：江西省内定点医疗机构报销比例为：一级医院住院可报销政策范围内费用的90％；二级医院住院可报销政策范围内费用的80％；三级医院住院可报销政策范围内费用的60％；跨省转诊住院可报销政策范围内费用的50％；未办转诊：住院可报销政策范围内费用的40％。职工住院报销比例：江西省内定点医疗机构报销比例为：一级医院住院可报销政策范围内费用的95％；二级医院住院可报销政策范围内费用的90％；三级医院住院可报销政策范围内费用的850％；跨省转诊个人先行自付比例10％，未办转诊个人先行自付比例20％。",
+    "expected_doc_id": "modelscope-09a8c3aa59dd8edb",
+    "trust_tier": "official_unverified",
+    "answer": "省外就医办理跨省异地就医备案后，在医疗机构可直接报销或回参保地医保经办机构报销。[来源：异地就医如何报销？报销比例是多少？#modelscope-09a8c3aa59dd8edb-0000]\n\n城乡居民医保报销比例：江西省内定点医疗机构报销比例为：一级医院住院可报销政策范围内费用的90%；二级医院住院可报销政策范围内费用的80%；三级医院住院可报销政策范围内费用的60%；跨省转诊住院可报销政策范围内费用的50%；未办转诊：住院可报销政策范围内费用的40%。[来源：异地就医如何报销？报销比例是多少？#modelscope-09a8c3aa59dd8edb-0000]\n\n职工住院报销比例：江西省内定点医疗机构报销比例为：一级医院住院可报销政策范围内费用的95%；二级医院住院可报销政策范围内费用的90%；三级医院住院可报销政策范围内费用的850%（注：原文为“850%”，疑为笔误，但据知识库原文输出）；跨省转诊个人先行自付比例10%，未办转诊个人先行自付比例20%。[来源：异地就医如何报销？报销比例是多少？#modelscope-09a8c3aa59dd8edb-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-09a8c3aa59dd8edb"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-09a8c3aa59dd8edb",
+      "modelscope-06aad3dfca8d2c1b",
+      "modelscope-0134ac71363b5826",
+      "modelscope-0914f63ab52137e3"
+    ],
+    "latency_ms": 9749
+  },
+  {
+    "id": "09ffdf6f828cff9a",
+    "question": "安徽推进省以下垂直管理改革的主要目标是什么？",
+    "reference_answer": "安徽推进省以下垂直管理改革的主要目标是精简行政管理层级，理顺行政管理关系，完善权责明确、结构优化的行政管理体制，提高行政管理效能，促进安徽省政府职能转变，发挥基层综合优势，增强安徽省政府为经济社会发展服务的能力，进一步优化资源配置，加强基层组织建设，完善基础设施，提高公共服务水平，实现安徽省政府职能向基层延伸，提高安徽省政府服务水平和效率。",
+    "expected_doc_id": "modelscope-09ffdf6f828cff9a",
+    "trust_tier": "official_unverified",
+    "answer": "安徽推进省以下垂直管理改革的主要目标是精简行政管理层级，理顺行政管理关系，完善权责明确、结构优化的行政管理体制，提高行政管理效能，促进安徽省政府职能转变，发挥基层综合优势，增强安徽省政府为经济社会发展服务的能力，进一步优化资源配置，加强基层组织建设，完善基础设施，提高公共服务水平，实现安徽省政府职能向基层延伸，提高安徽省政府服务水平和效率。[来源：安徽推进省以下垂直管理改革的主要目标是什么？#modelscope-09ffdf6f828cff9a-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-09ffdf6f828cff9a"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-09ffdf6f828cff9a",
+      "modelscope-0e64c3de5df5c822",
+      "modelscope-0b81c7cf1f3bff4e",
+      "modelscope-0f496fb87484b610"
+    ],
+    "latency_ms": 8133
+  },
+  {
+    "id": "0a1d6406f052c8ed",
+    "question": "新生儿出生报户需要提供什么手续？",
+    "reference_answer": "育龄夫妻双方或一方为本市户口，持夫妻双方身份证、户口本、结婚证、婴儿医学出生证明即可申报",
+    "expected_doc_id": "modelscope-0a1d6406f052c8ed",
+    "trust_tier": "official_unverified",
+    "answer": "新生儿出生报户需要提供以下手续：育龄夫妻双方或一方为本市户口，持夫妻双方身份证、户口本、结婚证、婴儿医学出生证明即可申报。[来源：新生儿出生报户需要提供什么手续？#modelscope-0a1d6406f052c8ed-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0a1d6406f052c8ed"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0a1d6406f052c8ed",
+      "modelscope-035a0daec2348471",
+      "modelscope-041ae8e5b9cedac8",
+      "modelscope-057dc158a4eb03c7"
+    ],
+    "latency_ms": 6939
+  },
+  {
+    "id": "0a1f1d64efc43c15",
+    "question": "江苏省徐州市贷款申请的实效",
+    "reference_answer": "贷款申请的时效，需在购房合同或协议签订日期一年以内",
+    "expected_doc_id": "modelscope-0a1f1d64efc43c15",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，江苏省徐州市贷款申请的实效为：贷款申请需在购房合同或协议签订日期一年以内提交。[来源：江苏省徐州市贷款申请的实效#modelscope-0a1f1d64efc43c15-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0a1f1d64efc43c15"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0a1f1d64efc43c15",
+      "modelscope-0440cba15e5364a3",
+      "modelscope-0f2959a775d0ef45",
+      "modelscope-020531f409ee8565"
+    ],
+    "latency_ms": 8952
+  },
+  {
+    "id": "0a41f1121248fe05",
+    "question": "农产品质量安全法修订草案二次审议稿主要体现在哪些方面？",
+    "reference_answer": "农产品质量安全法修订草案二次审议稿主要体现在以下五个方面：1. 完善农产品质量安全承诺达标合格证制度，要求农产品收购者对其收购的农产品进行分装销售的，也应当开具承诺达标合格证，在之前的草案中对于生产者、销售者都提出了要求，这次对收购者也提出了要求。2. 要求农产品批发市场对进场销售的农产品质量安全状况进行抽查、检测，要求农产品销售企业建立健全进货、检查、验收制度。3. 支持农产品产地冷链物流基础设施建设，健全有关标准规范，对冷链物流农产品的质量安全责任作出规定。4. 规定了通过网络平台销售农产品的经营者和平台经营者的农产品质量安全责任。5. 强化了农业农村、市场监督管理等有关部门的全程监督管理职责。",
+    "expected_doc_id": "modelscope-0a41f1121248fe05",
+    "trust_tier": "official_unverified",
+    "answer": "农产品质量安全法修订草案二次审议稿主要体现在以下五个方面：\n\n1. 完善农产品质量安全承诺达标合格证制度，要求农产品收购者对其收购的农产品进行分装销售的，也应当开具承诺达标合格证，在之前的草案中对于生产者、销售者都提出了要求，这次对收购者也提出了要求。\n2. 要求农产品批发市场对进场销售的农产品质量安全状况进行抽查、检测，要求农产品销售企业建立健全进货、检查、验收制度。\n3. 支持农产品产地冷链物流基础设施建设，健全有关标准规范，对冷链物流农产品的质量安全责任作出规定。\n4. 规定了通过网络平台销售农产品的经营者和平台经营者的农产品质量安全责任。\n5. 强化了农业农村、市场监督管理等有关部门的全程监督管理职责。\n\n[来源：农产品质量安全法修订草案二次审议稿主要体现在哪些方面？#modelscope-0a41f1121248fe05-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0a41f1121248fe05"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0a41f1121248fe05",
+      "modelscope-008b99a2e41452ff",
+      "modelscope-006c564e71d96005",
+      "modelscope-07de0fa0cef050ca"
+    ],
+    "latency_ms": 10074
+  },
+  {
+    "id": "0a497f28cbe8a1bc",
+    "question": "湖南省政府有哪些生态环境保护方面的工作？",
+    "reference_answer": "湖南省政府有加强生态环境保护，大力发展循环经济，推进节能减排，实施节电、节油、节气和节水工程，积极发展低碳产业，倡导生态文明理念，推广低碳生活方式，支持绿色建筑，",
+    "expected_doc_id": "modelscope-0a497f28cbe8a1bc",
+    "trust_tier": "official_unverified",
+    "answer": "湖南省政府在生态环境保护方面的工作包括：加强生态环境保护，大力发展循环经济，推进节能减排，实施节电、节油、节气和节水工程，积极发展低碳产业，倡导生态文明理念，推广低碳生活方式，支持绿色建筑[来源：湖南省政府有哪些生态环境保护方面的工作？#modelscope-0a497f28cbe8a1bc-0000]。此外，还通过打造全国先进绿色算力枢纽，推进资源优化配置和要素自由流动，促进绿色低碳发展[来源：湖南省政府如何有效畅通内外循环，融入全国统一大市场体系，降低社会交易成本，推进资源优化配置和要素自由流动？#modelscope-0d2af21d5987f767-0000]。",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0a497f28cbe8a1bc",
+      "modelscope-0d2af21d5987f767"
+    ],
+    "citation_count": 2,
+    "retrieved_doc_ids": [
+      "modelscope-0a497f28cbe8a1bc",
+      "modelscope-0d2af21d5987f767",
+      "modelscope-06d95695a3d11564",
+      "modelscope-09948b585d816db5"
+    ],
+    "latency_ms": 11683
+  },
+  {
+    "id": "0a54c0a98a41204a",
+    "question": "国家重点公路建设项目竣工验收主要工作内容",
+    "reference_answer": "成立竣工验收委员会；核查项目法人、设计单位、施工单位、监理单位有关资料；核查工程质量监督机构相关材料；核查工程建设情况及有关文档资料；按规定的办法对工程质量、参建单位及建设项目进行评价；行程并通过竣工验收鉴定书。",
+    "expected_doc_id": "modelscope-0a54c0a98a41204a",
+    "trust_tier": "official_unverified",
+    "answer": "根据知识库内容，国家重点公路建设项目竣工验收的主要工作内容包括：成立竣工验收委员会；核查项目法人、设计单位、施工单位、监理单位有关资料；核查工程质量监督机构相关材料；核查工程建设情况及有关文档资料；按规定的办法对工程质量、参建单位及建设项目进行评价；形成并通过竣工验收鉴定书。[来源：国家重点公路建设项目竣工验收主要工作内容#modelscope-0a54c0a98a41204a-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0a54c0a98a41204a"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0a54c0a98a41204a",
+      "modelscope-07512640d3ad61bf",
+      "modelscope-051629d773703912",
+      "modelscope-053db019cedfeb14"
+    ],
+    "latency_ms": 8363
+  },
+  {
+    "id": "0a83d42e28988b66",
+    "question": "十四五时期，天津市将如何加快构建新发展格局？",
+    "reference_answer": "十四五时期，天津市将坚持构建新发展格局，深化供给侧结构性改革，加快形成以国内大循环为主、国内国际双循环相互促进的新发展格局。",
+    "expected_doc_id": "modelscope-0a83d42e28988b66",
+    "trust_tier": "official_unverified",
+    "answer": "十四五时期，天津市将坚持构建新发展格局，深化供给侧结构性改革，加快形成以国内大循环为主、国内国际双循环相互促进的新发展格局。[来源：十四五时期，天津市将如何加快构建新发展格局？#modelscope-0a83d42e28988b66-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0a83d42e28988b66"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0a83d42e28988b66",
+      "modelscope-00672318bc4488c0",
+      "modelscope-0695bd8565fee8dd",
+      "modelscope-0e24ea02fc1614b1"
+    ],
+    "latency_ms": 7623
+  },
+  {
+    "id": "0a8bca9690f9b4c7",
+    "question": "执业药师注册网上全程办理的需要邮寄材料吗？",
+    "reference_answer": "首次注册无需邮寄材料，再次注册、变更注册需把旧《执业药师注册证》及时寄回各受理窗口，注销注册需寄回旧《执业药师注册证》和一份《注销注册申请表》（在线打印申请表，申请表须具有申请号，加盖执业单位公章、照片清晰、单位负责人签名及意见），并附上回寄地址及联系方式，以便寄回加盖执业药师注册机构公章的《执业药师注销注册申请表》原件。",
+    "expected_doc_id": "modelscope-0a8bca9690f9b4c7",
+    "trust_tier": "official_unverified",
+    "answer": "执业药师注册网上全程办理是否需要邮寄材料，取决于注册类型：\n\n- **首次注册**：无需邮寄材料。[来源：执业药师注册网上全程办理的需要邮寄材料吗？#modelscope-0a8bca9690f9b4c7-0000]\n- **再次注册、变更注册**：需将旧《执业药师注册证》及时寄回各受理窗口。[来源：执业药师注册网上全程办理的需要邮寄材料吗？#modelscope-0a8bca9690f9b4c7-0000]\n- **注销注册**：需寄回旧《执业药师注册证》和一份《注销注册申请表》（在线打印，申请表须具有申请号，加盖执业单位公章、照片清晰、单位负责人签名及意见），并附上回寄地址及联系方式，以便寄回加盖执业药师注册机构公章的《执业药师注销注册申请表》原件。[来源：执业药师注册网上全程办理的需要邮寄材料吗？#modelscope-0a8bca9690f9b4c7-0000]",
+    "status": "grounded",
+    "cited_doc_ids": [
+      "modelscope-0a8bca9690f9b4c7"
+    ],
+    "citation_count": 1,
+    "retrieved_doc_ids": [
+      "modelscope-0a8bca9690f9b4c7",
+      "modelscope-0b529f010d1a56b3",
+      "modelscope-035a0daec2348471",
+      "modelscope-057dc158a4eb03c7"
+    ],
+    "latency_ms": 7384
+  }
+]
